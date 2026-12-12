@@ -23,7 +23,7 @@ body {
 }
 
 .container {
-  max-width: 900px;
+  max-width: 960px;
   margin: 0 auto;
   padding: 48px 20px 80px;
 }
@@ -34,8 +34,8 @@ body {
   justify-content: space-between;
   align-items: flex-end;
   gap: 16px;
-  padding-bottom: 28px;
-  margin-bottom: 32px;
+  padding-bottom: 24px;
+  margin-bottom: 28px;
   border-bottom: 1px solid #1e293b;
 }
 
@@ -93,14 +93,16 @@ body {
   background: #0d1526;
   border: 1px solid #1e293b;
   border-radius: 16px;
-  padding: 20px;
+  padding: 22px;
   margin-bottom: 24px;
   box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .search-wrap {
   position: relative;
-  margin-bottom: 16px;
 }
 
 .search-input {
@@ -134,24 +136,52 @@ body {
   cursor: pointer;
 }
 
+.filter-section {
+  border-top: 1px solid #1a243b;
+  padding-top: 16px;
+}
+
+.filter-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
 .filter-label {
   font-size: 12px;
   color: #94a3b8;
-  margin-bottom: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  color: #60a5fa;
+  font-size: 12px;
+  cursor: pointer;
   font-weight: 600;
 }
 
-.team-list {
+.date-controls {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  align-items: center;
+  gap: 10px;
 }
 
-.team-btn {
+.preset-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.preset-btn {
   background: #131e36;
   color: #cbd5e1;
   border: 1px solid #263554;
-  padding: 6px 14px;
+  padding: 6px 12px;
   border-radius: 8px;
   font-size: 13px;
   font-weight: 600;
@@ -159,16 +189,103 @@ body {
   transition: all 0.15s ease;
 }
 
+.preset-btn:hover {
+  background: #1e2f52;
+  color: #fff;
+}
+
+.preset-btn.active {
+  background: #002D72;
+  color: #fff;
+  border-color: #60a5fa;
+}
+
+.custom-date-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #060b14;
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px solid #263554;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.date-input {
+  background: transparent;
+  border: none;
+  color: #f1f5f9;
+  font-family: monospace;
+  font-size: 13px;
+  outline: none;
+  color-scheme: dark;
+}
+
+.league-group {
+  margin-bottom: 12px;
+}
+
+.league-group:last-child {
+  margin-bottom: 0;
+}
+
+.league-tag {
+  font-size: 11px;
+  color: #64748b;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.team-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.team-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #131e36;
+  color: #cbd5e1;
+  border: 1px solid #263554;
+  padding: 5px 11px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.team-btn.has-news {
+  border-color: #3b5280;
+  color: #f8fafc;
+}
+
+.team-btn.no-news {
+  opacity: 0.55;
+}
+
 .team-btn:hover {
+  opacity: 1;
   background: #1e2f52;
   color: #ffffff;
 }
 
 .team-btn.active {
+  opacity: 1;
   background: #E31937;
   color: #ffffff;
   border-color: #ff4d67;
   box-shadow: 0 4px 12px rgba(227, 25, 55, 0.35);
+}
+
+.team-count {
+  background: rgba(255, 255, 255, 0.15);
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 999px;
 }
 
 .status-bar {
@@ -188,6 +305,21 @@ body {
   text-decoration: underline;
   cursor: pointer;
   font-size: 13px;
+}
+
+.empty-box {
+  text-align: center;
+  padding: 56px 20px;
+  background: #0d1526;
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  color: #94a3b8;
+}
+
+.empty-box h3 {
+  color: #f1f5f9;
+  margin-bottom: 8px;
+  font-size: 18px;
 }
 
 .card-list {
