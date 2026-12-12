@@ -1,27 +1,58 @@
 {
-  "updated_at": "2026-12-12 16:59:00",
-  "total_count": 1,
-  "transactions": [
+  "updated_at": "2026-12-12",
+  "trades": [
     {
-      "transaction_id": 999001,
-      "date": "2026-12-12",
-      "tier": "重磅交易",
-      "headline_zh": "道奇與紅襪達成休賽季重磅交易補強先發輪值",
-      "summary_zh": "道奇送出兩名農場潛力新秀，向紅襪換來具備三振能力的先發左投，強化新球季先發深度。",
-      "teams_involved_zh": ["道奇", "紅襪"],
-      "team_acquired": [
-        {
-          "team_zh": "道奇",
-          "assets_zh": ["克羅謝 (Garrett Crochet)"]
-        },
-        {
-          "team_zh": "紅襪",
-          "assets_zh": ["提爾 (Kyle Teel)", "蒙哥馬利 (Braden Montgomery)"]
-        }
+      "date": "2026-12-05",
+      "teams": [
+        "安索阿特吉加勒比人",
+        "拉臘紅雀"
       ],
-      "players_zh": ["克羅謝 (Garrett Crochet)", "提爾 (Kyle Teel)", "蒙哥馬利 (Braden Montgomery)"],
-      "is_taiwanese_player": false,
-      "raw_description": "Los Angeles Dodgers traded C Kyle Teel and OF Braden Montgomery to Boston Red Sox for LHP Garrett Crochet."
+      "headline": "冬盟小幅投手互換！加勒比人網羅右投艾德格納瓦洛",
+      "summary": "委內瑞拉冬季聯盟傳出交易消息，安索阿特吉加勒比人隊送出左投利亞爾維斯布雷托，向拉臘紅雀隊換來右投艾德格納瓦洛，希望藉此補強牛棚戰力，迎接接下來的季後賽殊死戰。",
+      "players_moved": [
+        "Liarvis Breto (利亞爾維斯布雷托)",
+        "Edgar Navarro (艾德格納瓦洛)"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "teams": [
+        "麥加倫航海家",
+        "安索阿特吉加勒比人"
+      ],
+      "headline": "大聯盟級內野手轉戰加勒比人！航海家換包商迎回多位新秀",
+      "summary": "冬盟重磅交易出爐！麥加倫航海家隊送出大聯盟經驗豐富的游擊手奧蘭多亞西亞，向安索阿特吉加勒比人隊換取二壘手迪亞哥維拉斯奎茲及右投安傑培瑞茲，展現積極補強企圖心。",
+      "players_moved": [
+        "Diego Velasquez (迪亞哥維拉斯奎茲)",
+        "Angel Perez (安傑培瑞茲)",
+        "Orlando Arcia (奧蘭多亞西亞)"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "teams": [
+        "奧夫雷貢雅基",
+        "埃莫西奧橘子農夫"
+      ],
+      "headline": "墨聯冬盟內野大物轉隊！路易斯烏里亞斯改披橘子農夫戰袍",
+      "summary": "墨西哥太平洋聯盟傳出球員異動，奧夫雷貢雅基隊將內野手路易斯烏里亞斯交易至埃莫西奧橘子農夫隊，換取右投安傑赫南德茲與游擊手雷瓦吉賈西亞，期盼透過陣容重整衝刺戰績。",
+      "players_moved": [
+        "Luis Urías (路易斯烏里亞斯)",
+        "Angel Hernandez (安傑赫南德茲)",
+        "Reivaj Garcia (雷瓦吉賈西亞)"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "teams": [
+        "休士頓太空人",
+        "克里夫蘭守護者"
+      ],
+      "headline": "太空人與守護者達成交易！右投麥可諾爾轉戰克里夫蘭",
+      "summary": "大聯盟休賽季交易再添一樁，休士頓太空人隊將右投麥可諾爾交易至克里夫蘭守護者隊，換取日後指定球員（Future Considerations）以及國際簽約金空間，增加球隊農場操作彈性。",
+      "players_moved": [
+        "Michael Knorr (麥可諾爾)"
+      ]
     }
   ]
 }
