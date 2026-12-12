@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import time
 import hashlib
@@ -17,7 +18,6 @@ MLB_TEAM_ID_MAP = {
     119: "洛杉磯道奇", 135: "聖地牙哥教士", 109: "亞利桑那響尾蛇", 137: "舊金山巨人", 115: "科羅拉多落磯",
 }
 
-# 僅使用目前線上有效的 Gemini 3.5 系列模型
 MODELS = [
     "gemini-3.5-flash-lite",
     "gemini-3.5-flash",
@@ -27,9 +27,9 @@ class TradeItem(BaseModel):
     uid: str = Field(default="", description="系統識別指紋，請原樣保留")
     date: str = Field(description="交易或簽約日期 YYYY-MM-DD")
     teams: list[str] = Field(description="涉及球隊標準繁體中文名稱")
-    headline: str = Field(description="台灣棒球媒體風格的吸睛繁體中文標題")
-    summary: str = Field(description="台灣球迷習慣的繁體中文交易/簽約/續約摘要與籌碼分析，約 80-120 字")
-    players_moved: list[str] = Field(description="異動球員名單（英文原名與常見中文譯名）")
+    headline: str = Field(description="台灣專業棒球媒體風格的繁體中文標題，球員人名必須使用官方英文原文（例如：紅襪重砲 Jarren Duran 轉戰教士）")
+    summary: str = Field(description="台灣球迷習慣的繁體中文交易/簽約/續約摘要與籌碼分析，約 80-120 字，所有球員人名必須保留英文原文，不可音譯為中文")
+    players_moved: list[str] = Field(description="異動球員名單，僅填寫官方英文原名（例如 ['Jarren Duran', 'Ryan Lynch']），不可加註中文譯名")
 
 class BatchResponse(BaseModel):
     trades: list[TradeItem]
@@ -40,6 +40,11 @@ class TradeReport(BaseModel):
 
 def make_uid(date_str: str, text: str) -> str:
     return hashlib.md5(f"{date_str}:{text}".encode("utf-8")).hexdigest()[:12]
+
+def clean_player_name(name: str) -> str:
+    """移除括號內的中文音譯，僅保留純英文球員名稱"""
+    cleaned = re.sub(r"\s*[\(（][^\x00-\x7F]+[\)）]", "", name).strip()
+    return cleaned
 
 def is_major_move(tx: dict) -> bool:
     type_code = tx.get("typeCode", "")
@@ -152,12 +157,13 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
 
 def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
     prompt = (
-        "請將以下 MLB 官方英文交易、自由球員簽約與續約自家球員紀錄，逐筆翻譯並整理成台灣職棒球迷習慣的繁體中文快報。\n"
-        "【嚴格要求】：\n"
+        "請將以下 MLB 官方英文交易、自由球員簽約與續約自家球員紀錄，逐筆整理成台灣專業棒球媒體（如運動視界、PTT Baseball 板）習慣的繁體中文快報。\n"
+        "【嚴格格式與用語規範】：\n"
         "1. 輸入共有幾筆，就必須一對一輸出幾筆，每筆的 uid 必須原封不動保留，絕對不可合併或遺漏！\n"
-        "2. 若為續約自家球員（如 re-signed / extension / agreed to terms），請在標題清楚寫出「續約」或「簽回自家球員」。\n"
-        "3. teams 欄位必須保留輸入的 known_teams，若描述中有提及另一支大聯盟球隊，請補齊該隊的標準台灣譯名（例如：紐約洋基、洛杉磯道奇、運動家等）。\n"
-        "4. 標題與內文一律稱「運動家」，不可出現「奧克蘭運動家」。\n\n"
+        "2. 【極重要】所有球員姓名在 headline（標題）、summary（摘要）與 players_moved（異動名單）中，**一律必須保留英文原文**（例如寫「紅襪重砲 Jarren Duran 轉戰教士」，嚴禁寫成「杜蘭」或任何中文音譯）。players_moved 陣列也只能放純英文全名，不可加括號中文。\n"
+        "3. 若為續約自家球員（如 re-signed / extension / agreed to terms），請在標題清楚寫出「續約」或「簽回」。\n"
+        "4. teams 欄位必須保留輸入的 known_teams，若描述中有提及另一支大聯盟球隊，請補齊該隊的標準台灣譯名（例如：紐約洋基、洛杉磯道奇、運動家等）。\n"
+        "5. 標題與內文一律稱「運動家」，不可出現「奧克蘭運動家」。\n\n"
         + json.dumps(batch, ensure_ascii=False)
     )
 
@@ -189,6 +195,7 @@ def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
                 item["teams"] = sorted(list(merged_teams))
                 item["headline"] = item.get("headline", "").replace("奧克蘭運動家", "運動家")
                 item["summary"] = item.get("summary", "").replace("奧克蘭運動家", "運動家")
+                item["players_moved"] = [clean_player_name(p) for p in item.get("players_moved", []) if p.strip()]
                 results.append(TradeItem(**item))
             return results
         except Exception as e:
@@ -206,6 +213,7 @@ def save_progress(file_path: str, today_str: str, items: list[TradeItem]):
     os.makedirs(os.path.dirname(file_path), exist_ok=True)
     dedup: dict[str, TradeItem] = {}
     for item in items:
+        item.players_moved = [clean_player_name(p) for p in item.players_moved if p.strip()]
         key = item.uid if item.uid else make_uid(item.date, item.headline)
         dedup[key] = item
     sorted_items = sorted(dedup.values(), key=lambda x: x.date, reverse=True)[:300]
