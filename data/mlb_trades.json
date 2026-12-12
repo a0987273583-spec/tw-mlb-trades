@@ -1,1 +1,2904 @@
-{"updated_at": "", "trades": []}
+{
+  "updated_at": "2026-12-12",
+  "trades": [
+    {
+      "uid": "f6e76349c377",
+      "date": "2026-12-09",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "休士頓太空人",
+        "克里夫蘭守護者"
+      ],
+      "headline": "休士頓太空人交易右投 Michael Knorr 至克里夫蘭守護者 換取未來考量資產與國際簽約金",
+      "summary": "休士頓太空人將右投手 Michael Knorr 交易至克里夫蘭守護者，換取未來考量資產（Future Considerations）與國際球員簽約金額度（International Bonus Pool Money）。",
+      "players_moved": [
+        "Michael Knorr",
+        "Future Considerations",
+        "International Bonus Pool Money"
+      ],
+      "team_breakdown": [
+        {
+          "team": "休士頓太空人",
+          "acquired": [
+            "Future Considerations",
+            "International Bonus Pool Money"
+          ]
+        },
+        {
+          "team": "克里夫蘭守護者",
+          "acquired": [
+            "Michael Knorr"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-09",
+      "raw_description": "Houston Astros traded RHP Michael Knorr to Cleveland Guardians for Future Considerations. International Bonus Pool Money."
+    },
+    {
+      "uid": "15257e6e4e25",
+      "date": "2026-12-08",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [],
+      "headline": "奧布雷岡雅基人送出二壘手 Luis Urías 向埃爾莫西約橙衫軍換回兩名球員",
+      "summary": "奧布雷岡雅基人將二壘手 Luis Urías 交易至埃爾莫西約橙衫軍，換取右投手 Angel Hernandez 與游擊手 Reivaj Garcia。",
+      "players_moved": [
+        "Luis Urías",
+        "Angel Hernandez",
+        "Reivaj Garcia"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-08",
+      "raw_description": "Yaquis de Obregon traded 2B Luis Urías to Naranjeros de Hermosillo for RHP Angel Hernandez and SS Reivaj Garcia."
+    },
+    {
+      "uid": "07a6fbc08225",
+      "date": "2026-12-07",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [],
+      "headline": "馬格亞尼斯航海家發動交易 送出 Diego Velasquez 與 Angel Perez 換回游擊手 Orlando Arcia",
+      "summary": "馬格亞尼斯航海家將二壘手 Diego Velasquez 與右投手 Angel Perez 交易至安索阿特吉加勒比人，換取游擊手 Orlando Arcia。",
+      "players_moved": [
+        "Diego Velasquez",
+        "Angel Perez",
+        "Orlando Arcia"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-07",
+      "raw_description": "Navegantes del Magallanes traded 2B Diego Velasquez and RHP Angel Perez to Caribes de Anzoategui for SS Orlando Arcia."
+    },
+    {
+      "uid": "13c525f409ac",
+      "date": "2026-12-05",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [],
+      "headline": "安索阿特吉加勒比人交易左投 Liarvis Breto 至拉拉紅雀 換回右投 Edgar Navarro",
+      "summary": "安索阿特吉加勒比人將左投手 Liarvis Breto 交易至拉拉紅雀，換取右投手 Edgar Navarro。",
+      "players_moved": [
+        "Liarvis Breto",
+        "Edgar Navarro"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-05",
+      "raw_description": "Caribes de Anzoategui traded LHP Liarvis Breto to Cardenales de Lara for RHP Edgar Navarro."
+    },
+    {
+      "uid": "2b0fffdaa1ca",
+      "date": "2026-12-01",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "休士頓太空人",
+        "密爾瓦基釀酒人"
+      ],
+      "headline": "密爾瓦基釀酒人交易右投 Garrett Stallings 至休士頓太空人 換回捕手 Luis De Leon",
+      "summary": "密爾瓦基釀酒人與休士頓太空人達成球員交易，釀酒人送出右投手 Garrett Stallings，換取太空人捕手 Luis De Leon。",
+      "players_moved": [
+        "Garrett Stallings",
+        "Luis De Leon"
+      ],
+      "team_breakdown": [
+        {
+          "team": "休士頓太空人",
+          "acquired": [
+            "Garrett Stallings"
+          ]
+        },
+        {
+          "team": "密爾瓦基釀酒人",
+          "acquired": [
+            "Luis De Leon"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Milwaukee Brewers traded RHP Garrett Stallings to Houston Astros for C Luis De Leon."
+    },
+    {
+      "uid": "d70c10adf873",
+      "date": "2026-12-01",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "波士頓紅襪",
+        "聖地牙哥教士"
+      ],
+      "headline": "波士頓紅襪將外野手 Jarren Duran 交易至聖地牙哥教士 換回三名潛力新秀",
+      "summary": "波士頓紅襪將左外野手 Jarren Duran 交易至聖地牙哥教士，換回右投手 Ryan Lynch、右投手 Kannon Kemp 以及外野手 Alex Conover。",
+      "players_moved": [
+        "Jarren Duran",
+        "Ryan Lynch",
+        "Kannon Kemp",
+        "Alex Conover"
+      ],
+      "team_breakdown": [
+        {
+          "team": "波士頓紅襪",
+          "acquired": [
+            "Ryan Lynch",
+            "Kannon Kemp",
+            "Alex Conover"
+          ]
+        },
+        {
+          "team": "聖地牙哥教士",
+          "acquired": [
+            "Jarren Duran"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Boston Red Sox traded LF Jarren Duran to San Diego Padres for RHP Ryan Lynch, RHP Kannon Kemp and OF Alex Conover."
+    },
+    {
+      "uid": "2eeab2700bee",
+      "date": "2026-12-01",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "多倫多藍鳥",
+        "舊金山巨人"
+      ],
+      "headline": "舊金山巨人與多倫多藍鳥完成投手交易 Carson Seymour 互換 Brendan Cellucci",
+      "summary": "舊金山巨人將右投手 Carson Seymour 交易至多倫多藍鳥，換取左投手 Brendan Cellucci。",
+      "players_moved": [
+        "Carson Seymour",
+        "Brendan Cellucci"
+      ],
+      "team_breakdown": [
+        {
+          "team": "多倫多藍鳥",
+          "acquired": [
+            "Carson Seymour"
+          ]
+        },
+        {
+          "team": "舊金山巨人",
+          "acquired": [
+            "Brendan Cellucci"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "San Francisco Giants traded RHP Carson Seymour to Toronto Blue Jays for LHP Brendan Cellucci."
+    },
+    {
+      "uid": "69d4f215d603",
+      "date": "2026-12-01",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "休士頓太空人",
+        "科羅拉多落磯"
+      ],
+      "headline": "科羅拉多落磯與休士頓太空人交易右投 Jeff Criswell 互換 Charlie Weber",
+      "summary": "科羅拉多落磯將右投手 Jeff Criswell 交易至休士頓太空人，換取右投手 Charlie Weber。",
+      "players_moved": [
+        "Jeff Criswell",
+        "Charlie Weber"
+      ],
+      "team_breakdown": [
+        {
+          "team": "休士頓太空人",
+          "acquired": [
+            "Jeff Criswell"
+          ]
+        },
+        {
+          "team": "科羅拉多落磯",
+          "acquired": [
+            "Charlie Weber"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Colorado Rockies traded RHP Jeff Criswell to Houston Astros for RHP Charlie Weber."
+    },
+    {
+      "uid": "17d41c8ecfe9",
+      "date": "2026-12-01",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "匹茲堡海盜",
+        "堪薩斯市皇家"
+      ],
+      "headline": "匹茲堡海盜交易游擊手 Jack Brannigan 至堪薩斯市皇家 換取右投 Nolan Hoffman",
+      "summary": "匹茲堡海盜將游擊手 Jack Brannigan 交易至堪薩斯市皇家，換取右投手 Nolan Hoffman。",
+      "players_moved": [
+        "Jack Brannigan",
+        "Nolan Hoffman"
+      ],
+      "team_breakdown": [
+        {
+          "team": "匹茲堡海盜",
+          "acquired": [
+            "Nolan Hoffman"
+          ]
+        },
+        {
+          "team": "堪薩斯市皇家",
+          "acquired": [
+            "Jack Brannigan"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman."
+    },
+    {
+      "uid": "a4e75e09b628",
+      "date": "2026-12-01",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "科羅拉多落磯",
+        "芝加哥白襪"
+      ],
+      "headline": "科羅拉多落磯交易左投 Garrett Brewer 至芝加哥白襪 換得外野手 Rikuu Nishida",
+      "summary": "科羅拉多落磯將左投手 Garrett Brewer 交易至芝加哥白襪，換取右外野手 Rikuu Nishida。",
+      "players_moved": [
+        "Garrett Brewer",
+        "Rikuu Nishida"
+      ],
+      "team_breakdown": [
+        {
+          "team": "科羅拉多落磯",
+          "acquired": [
+            "Rikuu Nishida"
+          ]
+        },
+        {
+          "team": "芝加哥白襪",
+          "acquired": [
+            "Garrett Brewer"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Colorado Rockies traded LHP Garrett Brewer to Chicago White Sox for RF Rikuu Nishida."
+    },
+    {
+      "uid": "01b7e80b6790",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "明尼蘇達雙城"
+      ],
+      "headline": "明尼蘇達雙城簽下自由球員左投 Steven Okert 強化牛棚戰力",
+      "summary": "明尼蘇達雙城正式簽下自由球員左投手 Steven Okert，持續補強牛棚左投陣容。",
+      "players_moved": [
+        "Steven Okert"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Minnesota Twins signed free agent LHP Steven Okert."
+    },
+    {
+      "uid": "88a6459a2f46",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "華盛頓國民"
+      ],
+      "headline": "華盛頓國民簽下自由球員左投 Taylor Hearn 增添投手深度",
+      "summary": "華盛頓國民宣布簽下自由球員左投手 Taylor Hearn，提升球隊投手陣容深度。",
+      "players_moved": [
+        "Taylor Hearn"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Washington Nationals signed free agent LHP Taylor Hearn."
+    },
+    {
+      "uid": "8b9caa4532a2",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "費城費城人"
+      ],
+      "headline": "費城費城人簽下自由球員二壘手 Gleyber Torres 補強內野打線",
+      "summary": "費城費城人正式簽下自由球員二壘手 Gleyber Torres，為球隊內野中樞及打擊火力帶來重磅補強。",
+      "players_moved": [
+        "Gleyber Torres"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Philadelphia Phillies signed free agent 2B Gleyber Torres."
+    },
+    {
+      "uid": "46dd96f85ce9",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約洋基"
+      ],
+      "headline": "紐約洋基網羅自由球員 Luis Arraez 強化一壘與進攻火力",
+      "summary": "紐約洋基宣布簽下自由球員一壘手 Luis Arraez，網羅安打好手提升打線運作能力。",
+      "players_moved": [
+        "Luis Arraez"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "New York Yankees signed free agent 1B Luis Arraez."
+    },
+    {
+      "uid": "b5a72841124c",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "辛辛那提紅人"
+      ],
+      "headline": "辛辛那提紅人簽下自由球員右投 Enyel De Los Santos 補強後援防線",
+      "summary": "辛辛那提紅人簽下自由球員右投手 Enyel De Los Santos，提升牛棚深度。",
+      "players_moved": [
+        "Enyel De Los Santos"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Cincinnati Reds signed free agent RHP Enyel De Los Santos."
+    },
+    {
+      "uid": "70bf5df5bbf7",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "密爾瓦基釀酒人"
+      ],
+      "headline": "補強投手陣容！密爾瓦基釀酒人簽下自由球員右投 Michael Soroka",
+      "summary": "密爾瓦基釀酒人正式簽下自由球員右投手 Michael Soroka，持續補強戰力。",
+      "players_moved": [
+        "Michael Soroka"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Milwaukee Brewers signed free agent RHP Michael Soroka."
+    },
+    {
+      "uid": "dd39ea278709",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "聖路易紅雀"
+      ],
+      "headline": "補強牛棚戰力！聖路易紅雀簽下自由球員右投 Pete Fairbanks",
+      "summary": "聖路易紅雀正式簽下自由球員右投手 Pete Fairbanks，提升後援戰力。",
+      "players_moved": [
+        "Pete Fairbanks"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "St. Louis Cardinals signed free agent RHP Pete Fairbanks."
+    },
+    {
+      "uid": "055583ae65ab",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "邁阿密馬林魚"
+      ],
+      "headline": "提升指定打擊戰力！邁阿密馬林魚簽下自由球員 Randal Grichuk",
+      "summary": "邁阿密馬林魚正式簽下自由球員指定打擊 Randal Grichuk，增加長打實力與打線深度。",
+      "players_moved": [
+        "Randal Grichuk"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Miami Marlins signed free agent DH Randal Grichuk."
+    },
+    {
+      "uid": "d9bacc419d99",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "聖地牙哥教士"
+      ],
+      "headline": "外野戰力大補強！聖地牙哥教士簽下自由球員右外野手 Seiya Suzuki",
+      "summary": "聖地牙哥教士宣佈簽下自由球員右外野手 Seiya Suzuki，大幅提升外野防守與整體打線火力。",
+      "players_moved": [
+        "Seiya Suzuki"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "San Diego Padres signed free agent RF Seiya Suzuki."
+    },
+    {
+      "uid": "64b98d3a756a",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "坦帕灣光芒"
+      ],
+      "headline": "左投戰力歸隊！坦帕灣光芒簽下自由球員 Jeffrey Springs",
+      "summary": "坦帕灣光芒簽下自由球員左投手 Jeffrey Springs，持續佈局先發與牛棚投手陣容。",
+      "players_moved": [
+        "Jeffrey Springs"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Tampa Bay Rays signed free agent LHP Jeffrey Springs."
+    },
+    {
+      "uid": "bc3defe834f5",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "費城費城人"
+      ],
+      "headline": "強化外野防線！費城費城人簽下自由球員中外野手 Daulton Varsho",
+      "summary": "費城費城人正式簽下自由球員中外野手 Daulton Varsho，為防守與打線深度提供強大支援。",
+      "players_moved": [
+        "Daulton Varsho"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Philadelphia Phillies signed free agent CF Daulton Varsho."
+    },
+    {
+      "uid": "da613a354752",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "辛辛那提紅人"
+      ],
+      "headline": "補強輪值戰力！辛辛那提紅人簽下自由球員右投 Frankie Montas",
+      "summary": "辛辛那提紅人宣佈簽下自由球員右投手 Frankie Montas，為先發輪值增添經驗與穩定度。",
+      "players_moved": [
+        "Frankie Montas"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Cincinnati Reds signed free agent RHP Frankie Montas."
+    },
+    {
+      "uid": "515f3561287f",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "芝加哥小熊"
+      ],
+      "headline": "投手戰力再升級！芝加哥小熊簽下自由球員右投 Hiromi Itoh",
+      "summary": "芝加哥小熊正式簽下自由球員右投手 Hiromi Itoh，補強投球戰力。",
+      "players_moved": [
+        "Hiromi Itoh"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Chicago Cubs signed free agent RHP Hiromi Itoh."
+    },
+    {
+      "uid": "6d02c0782deb",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "坦帕灣光芒"
+      ],
+      "headline": "強化先發左投！坦帕灣光芒簽下自由球員 Matthew Boyd",
+      "summary": "坦帕灣光芒簽下自由球員左投手 Matthew Boyd，進一步充實投手陣容。",
+      "players_moved": [
+        "Matthew Boyd"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Tampa Bay Rays signed free agent LHP Matthew Boyd."
+    },
+    {
+      "uid": "97c48be62b9c",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "匹茲堡海盜"
+      ],
+      "headline": "補充左投輪值！匹茲堡海盜簽下自由球員 JP Sears",
+      "summary": "匹茲堡海盜簽下自由球員左投手 JP Sears，提升投手群佈局深度。",
+      "players_moved": [
+        "JP Sears"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Pittsburgh Pirates signed free agent LHP JP Sears."
+    },
+    {
+      "uid": "5381e1861d2d",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "聖地牙哥教士"
+      ],
+      "headline": "輪值強勢補強！聖地牙哥教士簽下自由球員右投 Shane Bieber",
+      "summary": "聖地牙哥教士成功簽下自由球員右投手 Shane Bieber，顯著提升先發輪值競爭力。",
+      "players_moved": [
+        "Shane Bieber"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "San Diego Padres signed free agent RHP Shane Bieber."
+    },
+    {
+      "uid": "6ec1618e1ed0",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "費城費城人"
+      ],
+      "headline": "補強外野陣容！費城費城人簽下自由球員 Ramón Laureano",
+      "summary": "費城費城人正式簽下自由球員外野手 Ramón Laureano，增強外野戰力與板凳深度。",
+      "players_moved": [
+        "Ramón Laureano"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Philadelphia Phillies signed free agent OF Ramón Laureano."
+    },
+    {
+      "uid": "ae11e476e260",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "華盛頓國民"
+      ],
+      "headline": "補強先發戰力！華盛頓國民簽下自由球員右投 Nick Pivetta",
+      "summary": "華盛頓國民簽下自由球員右投手 Nick Pivetta，為輪值陣容增添即戰力。",
+      "players_moved": [
+        "Nick Pivetta"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Washington Nationals signed free agent RHP Nick Pivetta."
+    },
+    {
+      "uid": "03e7e042da89",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "芝加哥小熊"
+      ],
+      "headline": "加碼左投戰力！芝加哥小熊簽下自由球員 Ryan Yarbrough",
+      "summary": "芝加哥小熊正式簽下自由球員左投手 Ryan Yarbrough，強化投球陣容靈活性。",
+      "players_moved": [
+        "Ryan Yarbrough"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Chicago Cubs signed free agent LHP Ryan Yarbrough."
+    },
+    {
+      "uid": "328646c493fa",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "舊金山巨人"
+      ],
+      "headline": "重磅補強牛棚！舊金山巨人簽下自由球員右投 Kenley Jansen",
+      "summary": "舊金山巨人宣佈簽下自由球員右投手 Kenley Jansen，為後援投手群帶來資深戰力。",
+      "players_moved": [
+        "Kenley Jansen"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "San Francisco Giants signed free agent RHP Kenley Jansen."
+    },
+    {
+      "uid": "d421e83b646d",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "邁阿密馬林魚"
+      ],
+      "headline": "馬林魚補強內野陣容 簽下自由球員一壘手 Ildemaro Vargas",
+      "summary": "邁阿密馬林魚隊補強野手深度，正式簽下自由球員一壘手 Ildemaro Vargas。",
+      "players_moved": [
+        "Ildemaro Vargas"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Miami Marlins signed free agent 1B Ildemaro Vargas."
+    },
+    {
+      "uid": "921ede40a4af",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "聖地牙哥教士"
+      ],
+      "headline": "教士簽回右投 Michael King 強化先發輪值深度",
+      "summary": "聖地牙哥教士隊補強投手戰力，正式簽下自由球員右投手 Michael King。",
+      "players_moved": [
+        "Michael King"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "San Diego Padres signed free agent RHP Michael King."
+    },
+    {
+      "uid": "2c79e7075d05",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約大都會"
+      ],
+      "headline": "大都會網羅右投 Riley Thompson 補充投手戰力",
+      "summary": "紐約大都會隊簽下自由球員右投手 Riley Thompson，持續厚實投手陣容。",
+      "players_moved": [
+        "Riley Thompson"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "New York Mets signed free agent RHP Riley Thompson."
+    },
+    {
+      "uid": "67f07d2c03cb",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "辛辛那提紅人"
+      ],
+      "headline": "紅人簽下右投 Cole Sulser 補強牛棚深度",
+      "summary": "辛辛那提紅人隊正式簽下自由球員右投手 Cole Sulser，增加後援戰力選擇。",
+      "players_moved": [
+        "Cole Sulser"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Cincinnati Reds signed free agent RHP Cole Sulser."
+    },
+    {
+      "uid": "088b1a3caebc",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "洛杉磯道奇"
+      ],
+      "headline": "道奇補強牛棚 網羅自由球員右投 Clay Holmes",
+      "summary": "洛杉磯道奇隊出手補強牛棚，簽下自由球員右投手 Clay Holmes。",
+      "players_moved": [
+        "Clay Holmes"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Los Angeles Dodgers signed free agent RHP Clay Holmes."
+    },
+    {
+      "uid": "1763561c2e36",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "底特律老虎"
+      ],
+      "headline": "老虎戰力大補強 網羅自由球員強投 Kevin Gausman",
+      "summary": "底特律老虎隊補強先發輪值，簽下自由球員右投手 Kevin Gausman。",
+      "players_moved": [
+        "Kevin Gausman"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Detroit Tigers signed free agent RHP Kevin Gausman."
+    },
+    {
+      "uid": "79d9fa5c73d9",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "堪薩斯市皇家"
+      ],
+      "headline": "皇家強化外野防守 簽下自由球員中外野手 Myles Straw",
+      "summary": "堪薩斯市皇家隊簽下自由球員中外野手 Myles Straw，提供精采外野防禦力與速度戰術。",
+      "players_moved": [
+        "Myles Straw"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Kansas City Royals signed free agent CF Myles Straw."
+    },
+    {
+      "uid": "96ea80e520ce",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "辛辛那提紅人"
+      ],
+      "headline": "紅人續補牛棚戰力 簽下右投 Jimmy Herget",
+      "summary": "辛辛那提紅人隊簽下自由球員右投手 Jimmy Herget，進一步提升牛棚深度。",
+      "players_moved": [
+        "Jimmy Herget"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Cincinnati Reds signed free agent RHP Jimmy Herget."
+    },
+    {
+      "uid": "703bd0f421cc",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "聖地牙哥教士"
+      ],
+      "headline": "教士補強角落內野 網羅自由球員一壘手 Ty France",
+      "summary": "聖地牙哥教士隊簽下自由球員一壘手 Ty France，增加打擊火力與內野守備深度。",
+      "players_moved": [
+        "Ty France"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "San Diego Padres signed free agent 1B Ty France."
+    },
+    {
+      "uid": "ec78759fc122",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "堪薩斯市皇家"
+      ],
+      "headline": "皇家增添老將經驗 簽下自由球員右投 Craig Kimbrel",
+      "summary": "堪薩斯市皇家隊正式簽下資深自由球員右投手 Craig Kimbrel，為後援投手群添增經驗。",
+      "players_moved": [
+        "Craig Kimbrel"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Kansas City Royals signed free agent RHP Craig Kimbrel."
+    },
+    {
+      "uid": "b36791a476ab",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約洋基"
+      ],
+      "headline": "洋基補充先發深度 簽下自由球員右投 Paul Blackburn",
+      "summary": "紐約洋基隊簽下自由球員右投手 Paul Blackburn，增加輪值備援選項。",
+      "players_moved": [
+        "Paul Blackburn"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "New York Yankees signed free agent RHP Paul Blackburn."
+    },
+    {
+      "uid": "d7e64e01d88d",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "波士頓紅襪"
+      ],
+      "headline": "紅襪補強投手輪值 簽下自由球員右投 Aaron Civale",
+      "summary": "波士頓紅襪隊簽下自由球員右投手 Aaron Civale，為先發輪值增添實力。",
+      "players_moved": [
+        "Aaron Civale"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Boston Red Sox signed free agent RHP Aaron Civale."
+    },
+    {
+      "uid": "3ecceadb765b",
+      "date": "2026-12-01",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "運動家"
+      ],
+      "headline": "運動家網羅多守位工具人 簽下 Isiah Kiner-Falefa",
+      "summary": "運動家隊簽下自由球員二壘手 Isiah Kiner-Falefa，提升內野守備彈性與工具人深度。",
+      "players_moved": [
+        "Isiah Kiner-Falefa"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Athletics signed free agent 2B Isiah Kiner-Falefa."
+    },
+    {
+      "uid": "080199d6b59e",
+      "date": "2026-12-01",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [],
+      "headline": "聖胡安參議員與龐塞獅子達成交易 送出左投 Sidney Duprey",
+      "summary": "聖胡安參議員隊將左投手 Sidney Duprey 交易至龐塞獅子隊。",
+      "players_moved": [
+        "Sidney Duprey"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Senadores de San Juan traded LHP Sidney Duprey to Leones de Ponce."
+    },
+    {
+      "uid": "90cb25fec773",
+      "date": "2026-12-01",
+      "category": "交易",
+      "contract_info": "2換2交易",
+      "teams": [],
+      "headline": "馬亞圭斯印地安人與聖圖爾斯蟹人達成 2換2 交易",
+      "summary": "馬亞圭斯印地安人隊將左投手 Luis Leroy Cruz 及右投手 Bryant Salgado 送往聖圖爾斯蟹人隊，換回游擊手 Jeremy Arocho 與捕手 Roy Morales。",
+      "players_moved": [
+        "Luis Leroy Cruz",
+        "Bryant Salgado",
+        "Jeremy Arocho",
+        "Roy Morales"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Indios de Mayaguez traded LHP Luis Leroy Cruz and RHP Bryant Salgado to Cangrejeros de Santurce for SS Jeremy Arocho and C Roy Morales."
+    },
+    {
+      "uid": "70ba155c4fd8",
+      "date": "2026-12-01",
+      "category": "交易",
+      "contract_info": "2換1交易",
+      "teams": [],
+      "headline": "加拉加斯獅子與阿拉瓜老虎達成交易 送出 José Rondon 換回左投 Franklin Gómez",
+      "summary": "加拉加斯獅子將三壘手 José Rondon 與一壘手 Aldrem Corredor 交易至阿拉瓜老虎，換取左投手 Franklin Gómez。",
+      "players_moved": [
+        "José Rondon",
+        "Aldrem Corredor",
+        "Franklin Gómez"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-01",
+      "raw_description": "Leones del Caracas traded 3B José Rondon and 1B Aldrem Corredor to Tigres de Aragua for LHP Franklin Gómez."
+    },
+    {
+      "uid": "5b4c8efb21f5",
+      "date": "2026-11-30",
+      "category": "交易",
+      "contract_info": "1換2交易",
+      "teams": [
+        "紐約洋基",
+        "西雅圖水手"
+      ],
+      "headline": "洋基與水手完成交易 送出 SS José Caballero 換回兩名右投手",
+      "summary": "紐約洋基將游擊手 José Caballero 交易至西雅圖水手，換取右投手 Michael Rucker 與右投手 Nathan Taylor。",
+      "players_moved": [
+        "José Caballero",
+        "Michael Rucker",
+        "Nathan Taylor"
+      ],
+      "team_breakdown": [
+        {
+          "team": "西雅圖水手",
+          "acquired": [
+            "José Caballero"
+          ]
+        },
+        {
+          "team": "紐約洋基",
+          "acquired": [
+            "Michael Rucker",
+            "Nathan Taylor"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "New York Yankees traded SS José Caballero to Seattle Mariners for RHP Michael Rucker and RHP Nathan Taylor."
+    },
+    {
+      "uid": "a1b632b42d16",
+      "date": "2026-11-30",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "德州遊騎兵"
+      ],
+      "headline": "遊騎兵補強外野戰力 簽下自由球員 CF Cedric Mullins",
+      "summary": "德州遊騎兵與自由球員中外野手 Cedric Mullins 完成簽約，進一步強化外野陣容。",
+      "players_moved": [
+        "Cedric Mullins"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "Texas Rangers signed free agent CF Cedric Mullins."
+    },
+    {
+      "uid": "f889bd09d8a5",
+      "date": "2026-11-30",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "聖地牙哥教士"
+      ],
+      "headline": "教士補強牛棚戰力 簽下自由球員 RHP Bryan Abreu",
+      "summary": "聖地牙哥教士宣佈簽下自由球員右投手 Bryan Abreu，強化後援投手深度。",
+      "players_moved": [
+        "Bryan Abreu"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "San Diego Padres signed free agent RHP Bryan Abreu."
+    },
+    {
+      "uid": "e8a60b866f12",
+      "date": "2026-11-30",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "匹茲堡海盜"
+      ],
+      "headline": "海盜強化本壘防線 簽下自由球員 C Connor Wong",
+      "summary": "匹茲堡海盜補強捕手戰力，正式簽下自由球員 C Connor Wong。",
+      "players_moved": [
+        "Connor Wong"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "Pittsburgh Pirates signed free agent C Connor Wong."
+    },
+    {
+      "uid": "df855901716a",
+      "date": "2026-11-30",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "德州遊騎兵"
+      ],
+      "headline": "遊騎兵簽下自由球員 RF Luke Raley 繼續補強外野",
+      "summary": "德州遊騎兵持續打造外野深度，成功簽下自由球員右外野手 Luke Raley。",
+      "players_moved": [
+        "Luke Raley"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "Texas Rangers signed free agent RF Luke Raley."
+    },
+    {
+      "uid": "d6dd71ef4ffb",
+      "date": "2026-11-30",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "芝加哥白襪"
+      ],
+      "headline": "白襪補強投手戰力 簽下自由球員 RHP Nick Martinez",
+      "summary": "芝加哥白襪隊補強投手陣容，與自由球員右投手 Nick Martinez 完成簽約。",
+      "players_moved": [
+        "Nick Martinez"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "Chicago White Sox signed free agent RHP Nick Martinez."
+    },
+    {
+      "uid": "7ce626abf5ce",
+      "date": "2026-11-30",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "聖路易紅雀"
+      ],
+      "headline": "紅雀簽下自由球員 RHP Griffin Canning 補充先發輪值",
+      "summary": "聖路易紅雀隊補強投手陣容，正式簽下自由球員右投手 Griffin Canning。",
+      "players_moved": [
+        "Griffin Canning"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "St. Louis Cardinals signed free agent RHP Griffin Canning."
+    },
+    {
+      "uid": "9a1df446d030",
+      "date": "2026-11-30",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "明尼蘇達雙城"
+      ],
+      "headline": "雙城補強內野防線 簽下自由球員 2B Edmundo Sosa",
+      "summary": "明尼蘇達雙城隊簽下自由球員二壘手 Edmundo Sosa，增添中內野戰力與深度。",
+      "players_moved": [
+        "Edmundo Sosa"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "Minnesota Twins signed free agent 2B Edmundo Sosa."
+    },
+    {
+      "uid": "26864eb72488",
+      "date": "2026-11-30",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "芝加哥白襪"
+      ],
+      "headline": "白襪簽下自由球員 LF Tyrone Taylor 網羅外野好手",
+      "summary": "芝加哥白襪隊宣布簽下自由球員左外野手 Tyrone Taylor，進一步提升外野深度。",
+      "players_moved": [
+        "Tyrone Taylor"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "Chicago White Sox signed free agent LF Tyrone Taylor."
+    },
+    {
+      "uid": "631ae529b336",
+      "date": "2026-11-30",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約大都會"
+      ],
+      "headline": "大都會補強左投牛棚 簽下自由球員 LHP Alex Vesia",
+      "summary": "紐約大都會隊簽下自由球員左投手 Alex Vesia，強化後援投手陣容。",
+      "players_moved": [
+        "Alex Vesia"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "New York Mets signed free agent LHP Alex Vesia."
+    },
+    {
+      "uid": "2c4979311608",
+      "date": "2026-11-30",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "德州遊騎兵"
+      ],
+      "headline": "遊騎兵網羅日籍左投 簽下自由球員 LHP Shota Imanaga",
+      "summary": "德州遊騎兵積極補強投手陣容，成功簽下自由球員左投手 Shota Imanaga。",
+      "players_moved": [
+        "Shota Imanaga"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-30",
+      "raw_description": "Texas Rangers signed free agent LHP Shota Imanaga."
+    },
+    {
+      "uid": "bde96b2c3023",
+      "date": "2026-11-29",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "多倫多藍鳥"
+      ],
+      "headline": "藍鳥網羅強打二壘 簽下自由球員 2B Jazz Chisholm Jr.",
+      "summary": "多倫多藍鳥隊簽下自由球員二壘手 Jazz Chisholm Jr.，為打線與內野守備注入戰力。",
+      "players_moved": [
+        "Jazz Chisholm Jr."
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-29",
+      "raw_description": "Toronto Blue Jays signed free agent 2B Jazz Chisholm Jr.."
+    },
+    {
+      "uid": "b9aaedaf4709",
+      "date": "2026-11-29",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "多倫多藍鳥"
+      ],
+      "headline": "藍鳥補強牛棚戰力 簽下自由球員 LHP Adrian Morejon",
+      "summary": "多倫多藍鳥隊宣布簽下自由球員左投手 Adrian Morejon，增加投手深度。",
+      "players_moved": [
+        "Adrian Morejon"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-29",
+      "raw_description": "Toronto Blue Jays signed free agent LHP Adrian Morejon."
+    },
+    {
+      "uid": "043cf60c02d1",
+      "date": "2026-11-29",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "邁阿密馬林魚"
+      ],
+      "headline": "馬林魚補強捕手戰力 簽下自由球員 C Gary Sánchez",
+      "summary": "邁阿密馬林魚隊正式簽下資深自由球員捕手 Gary Sánchez。",
+      "players_moved": [
+        "Gary Sánchez"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-29",
+      "raw_description": "Miami Marlins signed free agent C Gary Sánchez."
+    },
+    {
+      "uid": "6601d2a8a6c0",
+      "date": "2026-11-29",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "科羅拉多落磯"
+      ],
+      "headline": "科羅拉多落磯簽下自由球員左投 Patrick Sandoval",
+      "summary": "科羅拉多落磯補強投手戰力，宣布簽下自由球員左投 Patrick Sandoval。",
+      "players_moved": [
+        "Patrick Sandoval"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-29",
+      "raw_description": "Colorado Rockies signed free agent LHP Patrick Sandoval."
+    },
+    {
+      "uid": "6d93304f0f9d",
+      "date": "2026-11-28",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "克里夫蘭守護者"
+      ],
+      "headline": "克里夫蘭守護者簽下自由球員左投 Foster Griffin",
+      "summary": "克里夫蘭守護者補強投手陣容，簽下自由球員左投 Foster Griffin。",
+      "players_moved": [
+        "Foster Griffin"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-28",
+      "raw_description": "Cleveland Guardians signed free agent LHP Foster Griffin."
+    },
+    {
+      "uid": "aa5459d26cf7",
+      "date": "2026-11-28",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "亞特蘭大勇士"
+      ],
+      "headline": "亞特蘭大勇士簽下自由球員右投 Tyler Mahle",
+      "summary": "亞特蘭大勇士補強先發與牛棚深度，正式簽下自由球員右投 Tyler Mahle。",
+      "players_moved": [
+        "Tyler Mahle"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-28",
+      "raw_description": "Atlanta Braves signed free agent RHP Tyler Mahle."
+    },
+    {
+      "uid": "cfe883e76bbd",
+      "date": "2026-11-28",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "巴爾的摩金鶯"
+      ],
+      "headline": "巴爾的摩金鶯簽下自由球員中外野手 Luis Robert Jr.",
+      "summary": "巴爾的摩金鶯提升外野戰力與打擊火力，成功簽下自由球員中外野手 Luis Robert Jr.。",
+      "players_moved": [
+        "Luis Robert Jr."
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-28",
+      "raw_description": "Baltimore Orioles signed free agent CF Luis Robert Jr.."
+    },
+    {
+      "uid": "8db0df03a36f",
+      "date": "2026-11-28",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "亞利桑那響尾蛇"
+      ],
+      "headline": "亞利桑那響尾蛇簽下自由球員右投 Kona Takahashi",
+      "summary": "亞利桑那響尾蛇強化投手戰力，簽下自由球員右投 Kona Takahashi。",
+      "players_moved": [
+        "Kona Takahashi"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-28",
+      "raw_description": "Arizona Diamondbacks signed free agent RHP Kona Takahashi."
+    },
+    {
+      "uid": "c5c9db21bb5d",
+      "date": "2026-11-28",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "亞特蘭大勇士"
+      ],
+      "headline": "亞特蘭大勇士簽下自由球員左外野手 Mauricio Dubón",
+      "summary": "亞特蘭大勇士網羅具備多功能防守能力的自由球員左外野手 Mauricio Dubón。",
+      "players_moved": [
+        "Mauricio Dubón"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-28",
+      "raw_description": "Atlanta Braves signed free agent LF Mauricio Dubón."
+    },
+    {
+      "uid": "e57d2983e640",
+      "date": "2026-11-28",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "明尼蘇達雙城"
+      ],
+      "headline": "明尼蘇達雙城簽下自由球員三壘手 Ryan Fitzgerald",
+      "summary": "明尼蘇達雙城簽下自由球員三壘手 Ryan Fitzgerald，補充內野戰力深度。",
+      "players_moved": [
+        "Ryan Fitzgerald"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-28",
+      "raw_description": "Minnesota Twins signed free agent 3B Ryan Fitzgerald."
+    },
+    {
+      "uid": "0ae54a8b8621",
+      "date": "2026-11-28",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "明尼蘇達雙城"
+      ],
+      "headline": "明尼蘇達雙城簽下自由球員右投 Kevin Ginkel",
+      "summary": "明尼蘇達雙城網羅自由球員右投 Kevin Ginkel，補強後援投手陣容。",
+      "players_moved": [
+        "Kevin Ginkel"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-28",
+      "raw_description": "Minnesota Twins signed free agent RHP Kevin Ginkel."
+    },
+    {
+      "uid": "8b870f6d8440",
+      "date": "2026-11-27",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "亞利桑那響尾蛇",
+        "匹茲堡海盜"
+      ],
+      "headline": "海盜與響尾蛇完成 1 換 1 交易！Henry Davis 與 Tim Tawa 互換東家",
+      "summary": "匹茲堡海盜與亞利桑那響尾蛇達成交易，海盜送出捕手 Henry Davis，換回響尾蛇一壘手 Tim Tawa。",
+      "players_moved": [
+        "Henry Davis",
+        "Tim Tawa"
+      ],
+      "team_breakdown": [
+        {
+          "team": "亞利桑那響尾蛇",
+          "acquired": [
+            "Henry Davis"
+          ]
+        },
+        {
+          "team": "匹茲堡海盜",
+          "acquired": [
+            "Tim Tawa"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-27",
+      "raw_description": "Pittsburgh Pirates traded C Henry Davis to Arizona Diamondbacks for 1B Tim Tawa."
+    },
+    {
+      "uid": "ba3d6c9205ea",
+      "date": "2026-11-27",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "多倫多藍鳥"
+      ],
+      "headline": "多倫多藍鳥簽下自由球員右投 Kaima Taira",
+      "summary": "多倫多藍鳥強化投手陣容，成功簽下自由球員右投 Kaima Taira。",
+      "players_moved": [
+        "Kaima Taira"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-27",
+      "raw_description": "Toronto Blue Jays signed free agent RHP Kaima Taira."
+    },
+    {
+      "uid": "9124dd17cb8f",
+      "date": "2026-11-27",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "底特律老虎"
+      ],
+      "headline": "底特律老虎簽下自由球員游擊手 Ha-Seong Kim",
+      "summary": "底特律老虎補強內野中線戰力，簽下自由球員游擊手 Ha-Seong Kim。",
+      "players_moved": [
+        "Ha-Seong Kim"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-27",
+      "raw_description": "Detroit Tigers signed free agent SS Ha-Seong Kim."
+    },
+    {
+      "uid": "abb2b2301090",
+      "date": "2026-11-27",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "底特律老虎"
+      ],
+      "headline": "底特律老虎簽下自由球員右投 Luis Gil",
+      "summary": "底特律老虎擴充投手戰力，簽下自由球員右投 Luis Gil。",
+      "players_moved": [
+        "Luis Gil"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-27",
+      "raw_description": "Detroit Tigers signed free agent RHP Luis Gil."
+    },
+    {
+      "uid": "332c2855bea1",
+      "date": "2026-11-27",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "聖地牙哥教士"
+      ],
+      "headline": "聖地牙哥教士簽下自由球員左投 JoJo Romero",
+      "summary": "聖地牙哥教士補強牛棚左投戰力，簽下自由球員左投 JoJo Romero。",
+      "players_moved": [
+        "JoJo Romero"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-27",
+      "raw_description": "San Diego Padres signed free agent LHP JoJo Romero."
+    },
+    {
+      "uid": "b1c9722e4fb3",
+      "date": "2026-11-27",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "堪薩斯市皇家"
+      ],
+      "headline": "堪薩斯市皇家簽下自由球員三壘手 Alec Bohm",
+      "summary": "堪薩斯市皇家補強角落內野打擊火力，成功簽下自由球員三壘手 Alec Bohm。",
+      "players_moved": [
+        "Alec Bohm"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-27",
+      "raw_description": "Kansas City Royals signed free agent 3B Alec Bohm."
+    },
+    {
+      "uid": "0d6cb671facf",
+      "date": "2026-11-27",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "科羅拉多落磯"
+      ],
+      "headline": "科羅拉多落磯簽下自由球員左投 David Peterson",
+      "summary": "科羅拉多落磯簽下自由球員左投 David Peterson，積極提升投手戰力深度。",
+      "players_moved": [
+        "David Peterson"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-27",
+      "raw_description": "Colorado Rockies signed free agent LHP David Peterson."
+    },
+    {
+      "uid": "a1ba7449784e",
+      "date": "2026-11-26",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "華盛頓國民"
+      ],
+      "headline": "補強左投戰力 華盛頓國民簽下自由球員 A.J. Puk",
+      "summary": "華盛頓國民隊官方宣布簽下自由球員左投手 A.J. Puk，進一步增添投手陣容深度與調度靈活性。",
+      "players_moved": [
+        "A.J. Puk"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-26",
+      "raw_description": "Washington Nationals signed free agent LHP A.J. Puk."
+    },
+    {
+      "uid": "42f7c73ce1c4",
+      "date": "2026-11-26",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [],
+      "headline": "馬薩特蘭鹿角與瓜薩韋棉花農達成交易 送出右投 Gerardo Gutierrez",
+      "summary": "馬薩特蘭鹿角隊將右投手 Gerardo Gutierrez 交易至瓜薩韋棉花農隊。",
+      "players_moved": [
+        "Gerardo Gutierrez"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-26",
+      "raw_description": "Venados de Mazatlan traded RHP Gerardo Gutierrez to Algodoneros de Guasave."
+    },
+    {
+      "uid": "0fe0262f230a",
+      "date": "2026-11-25",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約大都會"
+      ],
+      "headline": "震撼自由市場 紐約大都會強勢網羅王牌左投 Tarik Skubal",
+      "summary": "紐約大都會隊正式宣布與自由球員左投手 Tarik Skubal 達成合約協議，為先發輪值注入賽揚等級頂級戰力。",
+      "players_moved": [
+        "Tarik Skubal"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-25",
+      "raw_description": "New York Mets signed free agent LHP Tarik Skubal."
+    },
+    {
+      "uid": "8e391907eb0d",
+      "date": "2026-11-25",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約洋基"
+      ],
+      "headline": "鞏固牛棚戰力 紐約洋基簽下自由球員 Jonathan Loáisiga",
+      "summary": "紐約洋基隊簽下自由球員右投手 Jonathan Loáisiga，繼續強化後援投手陣容。",
+      "players_moved": [
+        "Jonathan Loáisiga"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-25",
+      "raw_description": "New York Yankees signed free agent RHP Jonathan Loáisiga."
+    },
+    {
+      "uid": "b2b7586a4476",
+      "date": "2026-11-25",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約大都會"
+      ],
+      "headline": "資深砲手重棒加盟 紐約大都會簽下自由球員一壘手 Paul Goldschmidt",
+      "summary": "紐約大都會宣布簽下自由球員一壘手 Paul Goldschmidt，大幅提升內野火力與休息室老將領袖價值。",
+      "players_moved": [
+        "Paul Goldschmidt"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-25",
+      "raw_description": "New York Mets signed free agent 1B Paul Goldschmidt."
+    },
+    {
+      "uid": "9be2e30d065b",
+      "date": "2026-11-25",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "克里夫蘭守護者"
+      ],
+      "headline": "補強投球戰力 克里夫蘭守護者簽下自由球員左投 Kris Bubic",
+      "summary": "克里夫蘭守護者隊簽下自由球員左投手 Kris Bubic，為投手群添加左投戰力與調度深度。",
+      "players_moved": [
+        "Kris Bubic"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-25",
+      "raw_description": "Cleveland Guardians signed free agent LHP Kris Bubic."
+    },
+    {
+      "uid": "3d3a4e888403",
+      "date": "2026-11-25",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "辛辛那提紅人"
+      ],
+      "headline": "守護本壘大關 辛辛那提紅人簽下自由球員捕手 Tyler Stephenson",
+      "summary": "辛辛那提紅人隊正式簽下自由球員捕手 Tyler Stephenson，持續穩固團隊捕手防線與打線深度。",
+      "players_moved": [
+        "Tyler Stephenson"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-25",
+      "raw_description": "Cincinnati Reds signed free agent C Tyler Stephenson."
+    },
+    {
+      "uid": "e4b7065fcfc9",
+      "date": "2026-11-25",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "芝加哥小熊"
+      ],
+      "headline": "擴充投手輪值 芝加哥小熊簽下自由球員左投 Trevor Rogers",
+      "summary": "芝加哥小熊隊宣布簽下自由球員左投手 Trevor Rogers，增強團隊先發與左投陣容。",
+      "players_moved": [
+        "Trevor Rogers"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-25",
+      "raw_description": "Chicago Cubs signed free agent LHP Trevor Rogers."
+    },
+    {
+      "uid": "43ef4b43a5e9",
+      "date": "2026-11-25",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "芝加哥小熊"
+      ],
+      "headline": "補強角落內野火力 芝加哥小熊簽下自由球員三壘手 Teruaki Sato",
+      "summary": "芝加哥小熊隊宣布與自由球員三壘手 Teruaki Sato 簽約，補強角落內野防務與打擊發揮空間。",
+      "players_moved": [
+        "Teruaki Sato"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-25",
+      "raw_description": "Chicago Cubs signed free agent 3B Teruaki Sato."
+    },
+    {
+      "uid": "e5c3e2b94eca",
+      "date": "2026-11-25",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "密爾瓦基釀酒人"
+      ],
+      "headline": "添增防守陣容戰力 密爾瓦基釀酒人簽下自由球員右投 Antonio Senzatela",
+      "summary": "密爾瓦基釀酒人隊簽下自由球員右投手 Antonio Senzatela，為投球陣容補充輪值與後援深度。",
+      "players_moved": [
+        "Antonio Senzatela"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-25",
+      "raw_description": "Milwaukee Brewers signed free agent RHP Antonio Senzatela."
+    },
+    {
+      "uid": "8f574721f6c9",
+      "date": "2026-11-25",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約大都會"
+      ],
+      "headline": "深化牛棚左投戰力 紐約大都會簽下自由球員 Darwinzon Hernández",
+      "summary": "紐約大都會隊簽下自由球員左投手 Darwinzon Hernández，持續強固牛棚中繼左投選擇。",
+      "players_moved": [
+        "Darwinzon Hernández"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-25",
+      "raw_description": "New York Mets signed free agent LHP Darwinzon Hernández."
+    },
+    {
+      "uid": "3f1264876eee",
+      "date": "2026-11-24",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約洋基"
+      ],
+      "headline": "補強左投後援陣容 紐約洋基簽下自由球員 Brent Suter",
+      "summary": "紐約洋基隊宣布簽下自由球員左投手 Brent Suter，引進經驗豐富的老將左投充實牛棚。",
+      "players_moved": [
+        "Brent Suter"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-24",
+      "raw_description": "New York Yankees signed free agent LHP Brent Suter."
+    },
+    {
+      "uid": "7ce6d56391a1",
+      "date": "2026-11-24",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約洋基"
+      ],
+      "headline": "穩定牛棚戰力 紐約洋基簽下自由球員左投 Tim Hill",
+      "summary": "紐約洋基隊簽下自由球員左投手 Tim Hill，確保牛棚戰術調度的左投後援深度。",
+      "players_moved": [
+        "Tim Hill"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-24",
+      "raw_description": "New York Yankees signed free agent LHP Tim Hill."
+    },
+    {
+      "uid": "c5fee290d301",
+      "date": "2026-11-24",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "巴爾的摩金鶯"
+      ],
+      "headline": "重磅補強先發輪值 巴爾的摩金鶯簽下自由球員右投 Freddy Peralta",
+      "summary": "巴爾的摩金鶯隊宣布簽下自由球員右投手 Freddy Peralta，大幅升級先發輪值威壓感與整體投手戰力。",
+      "players_moved": [
+        "Freddy Peralta"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-24",
+      "raw_description": "Baltimore Orioles signed free agent RHP Freddy Peralta."
+    },
+    {
+      "uid": "e7233a97f469",
+      "date": "2026-11-23",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "堪薩斯市皇家"
+      ],
+      "headline": "增添牛棚經驗 堪薩斯市皇家簽下自由球員左投 Caleb Thielbar",
+      "summary": "堪薩斯市皇家隊簽下自由球員左投手 Caleb Thielbar，進一步鞏固後援投手防線。",
+      "players_moved": [
+        "Caleb Thielbar"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-23",
+      "raw_description": "Kansas City Royals signed free agent LHP Caleb Thielbar."
+    },
+    {
+      "uid": "ea639c1d078e",
+      "date": "2026-11-20",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "芝加哥白襪",
+        "費城費城人"
+      ],
+      "headline": "白襪與費城人完成交易 送出 Jordan Leasure 換得右投 Christian Coppola",
+      "summary": "芝加哥白襪與費城費城人達成交易，白襪送出右投手 Jordan Leasure，換取費城人的右投手 Christian Coppola。",
+      "players_moved": [
+        "Jordan Leasure",
+        "Christian Coppola"
+      ],
+      "team_breakdown": [
+        {
+          "team": "芝加哥白襪",
+          "acquired": [
+            "Christian Coppola"
+          ]
+        },
+        {
+          "team": "費城費城人",
+          "acquired": [
+            "Jordan Leasure"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-20",
+      "raw_description": "Chicago White Sox traded RHP Jordan Leasure to Philadelphia Phillies for RHP Christian Coppola."
+    },
+    {
+      "uid": "6df487cf650e",
+      "date": "2026-11-20",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "多倫多藍鳥",
+        "科羅拉多落磯"
+      ],
+      "headline": "藍鳥將 Chase Lee 交易至落磯 換取現金補償",
+      "summary": "多倫多藍鳥將右投手 Chase Lee 交易至科羅拉多落磯，換取現金補償。",
+      "players_moved": [
+        "Chase Lee",
+        "Cash"
+      ],
+      "team_breakdown": [
+        {
+          "team": "多倫多藍鳥",
+          "acquired": [
+            "Cash"
+          ]
+        },
+        {
+          "team": "科羅拉多落磯",
+          "acquired": [
+            "Chase Lee"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-20",
+      "raw_description": "Toronto Blue Jays traded RHP Chase Lee to Colorado Rockies for cash."
+    },
+    {
+      "uid": "3fee5d2ad83f",
+      "date": "2026-11-20",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "坦帕灣光芒",
+        "舊金山巨人"
+      ],
+      "headline": "巨人與光芒完成交易 送出游擊手 Christian Koss 換來右投 Cole Stokes",
+      "summary": "舊金山巨人將游擊手 Christian Koss 交易至坦帕灣光芒，換取光芒隊右投手 Cole Stokes。",
+      "players_moved": [
+        "Christian Koss",
+        "Cole Stokes"
+      ],
+      "team_breakdown": [
+        {
+          "team": "舊金山巨人",
+          "acquired": [
+            "Cole Stokes"
+          ]
+        },
+        {
+          "team": "坦帕灣光芒",
+          "acquired": [
+            "Christian Koss"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-20",
+      "raw_description": "San Francisco Giants traded SS Christian Koss to Tampa Bay Rays for RHP Cole Stokes."
+    },
+    {
+      "uid": "5242fbb0c470",
+      "date": "2026-11-20",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "芝加哥小熊",
+        "華盛頓國民"
+      ],
+      "headline": "國民將右投 Braxton Roxby 交易至小熊 換取現金",
+      "summary": "華盛頓國民與芝加哥小熊完成交易，國民送出右投手 Braxton Roxby，換取小熊隊付出的現金。",
+      "players_moved": [
+        "Braxton Roxby",
+        "Cash"
+      ],
+      "team_breakdown": [
+        {
+          "team": "華盛頓國民",
+          "acquired": [
+            "Cash"
+          ]
+        },
+        {
+          "team": "芝加哥小熊",
+          "acquired": [
+            "Braxton Roxby"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-20",
+      "raw_description": "Washington Nationals traded RHP Braxton Roxby to Chicago Cubs for cash."
+    },
+    {
+      "uid": "f66828bdadce",
+      "date": "2026-11-20",
+      "category": "交易",
+      "contract_info": "1換2交易",
+      "teams": [
+        "明尼蘇達雙城",
+        "洛杉磯道奇"
+      ],
+      "headline": "雙城與道奇完成重磅交易 送出 Royce Lewis 換回 Bobby Miller 與捕手新秀",
+      "summary": "明尼蘇達雙城將一壘手 Royce Lewis 交易至洛杉磯道奇，換回右投手 Bobby Miller 以及捕手 Francisco Espinoza。",
+      "players_moved": [
+        "Royce Lewis",
+        "Bobby Miller",
+        "Francisco Espinoza"
+      ],
+      "team_breakdown": [
+        {
+          "team": "明尼蘇達雙城",
+          "acquired": [
+            "Bobby Miller",
+            "Francisco Espinoza"
+          ]
+        },
+        {
+          "team": "洛杉磯道奇",
+          "acquired": [
+            "Royce Lewis"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-20",
+      "raw_description": "Minnesota Twins traded 1B Royce Lewis to Los Angeles Dodgers for RHP Bobby Miller and C Francisco Espinoza."
+    },
+    {
+      "uid": "e1352c534eb7",
+      "date": "2026-11-20",
+      "category": "交易",
+      "contract_info": "2換1交易",
+      "teams": [
+        "亞利桑那響尾蛇",
+        "波士頓紅襪"
+      ],
+      "headline": "響尾蛇與紅襪發動交易 送走 Luke Dotson 換來右投 Johan Oviedo",
+      "summary": "亞利桑那響尾蛇將左投手 Luke Dotson 及未來指定籌碼交易至波士頓紅襪，換取右投手 Johan Oviedo。",
+      "players_moved": [
+        "Luke Dotson",
+        "Future Considerations",
+        "Johan Oviedo"
+      ],
+      "team_breakdown": [
+        {
+          "team": "亞利桑那響尾蛇",
+          "acquired": [
+            "Johan Oviedo"
+          ]
+        },
+        {
+          "team": "波士頓紅襪",
+          "acquired": [
+            "Luke Dotson",
+            "Future Considerations"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-20",
+      "raw_description": "Arizona Diamondbacks traded LHP Luke Dotson and Future Considerations to Boston Red Sox for RHP Johan Oviedo."
+    },
+    {
+      "uid": "6e3cec15426f",
+      "date": "2026-11-19",
+      "category": "交易",
+      "contract_info": "2換2交易",
+      "teams": [
+        "科羅拉多落磯",
+        "芝加哥白襪"
+      ],
+      "headline": "白襪與落磯達成2換2交易 送出 Luis Castillo 與 Davis Martin",
+      "summary": "芝加哥白襪將右投手 Luis Castillo 與右投手 Davis Martin 交易至科羅拉多落磯，換取左投手 Sean Sullivan 以及捕手 Douglas Veliz。",
+      "players_moved": [
+        "Luis Castillo",
+        "Davis Martin",
+        "Sean Sullivan",
+        "Douglas Veliz"
+      ],
+      "team_breakdown": [
+        {
+          "team": "芝加哥白襪",
+          "acquired": [
+            "Sean Sullivan",
+            "Douglas Veliz"
+          ]
+        },
+        {
+          "team": "科羅拉多落磯",
+          "acquired": [
+            "Luis Castillo",
+            "Davis Martin"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-19",
+      "raw_description": "Chicago White Sox traded RHP Luis Castillo and RHP Davis Martin to Colorado Rockies for LHP Sean Sullivan and C Douglas Veliz."
+    },
+    {
+      "uid": "6d83eff96ae3",
+      "date": "2026-11-18",
+      "category": "交易",
+      "contract_info": "3換3交易",
+      "teams": [
+        "堪薩斯市皇家",
+        "西雅圖水手"
+      ],
+      "headline": "水手與皇家進行3換3大交易 送走 Bryce Miller 換進 Maikel Garcia",
+      "summary": "西雅圖水手與堪薩斯市皇家達成三換三交易，水手送出右投手 Bryce Miller、右投手 Logan Evans 以及左投手 José A. Ferrer，換得皇家的三壘手 Maikel Garcia、右投手 L.P. Langevin 與右投手 James McArthur。",
+      "players_moved": [
+        "Bryce Miller",
+        "Logan Evans",
+        "José A. Ferrer",
+        "Maikel Garcia",
+        "L.P. Langevin",
+        "James McArthur"
+      ],
+      "team_breakdown": [
+        {
+          "team": "西雅圖水手",
+          "acquired": [
+            "Maikel Garcia",
+            "L.P. Langevin",
+            "James McArthur"
+          ]
+        },
+        {
+          "team": "堪薩斯市皇家",
+          "acquired": [
+            "Bryce Miller",
+            "Logan Evans",
+            "José A. Ferrer"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-18",
+      "raw_description": "Seattle Mariners traded RHP Bryce Miller, RHP Logan Evans and LHP José A. Ferrer to Kansas City Royals for 3B Maikel Garcia, RHP L.P. Langevin and RHP James McArthur."
+    },
+    {
+      "uid": "d418dcbc8c7a",
+      "date": "2026-11-18",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "底特律老虎",
+        "洛杉磯天使"
+      ],
+      "headline": "老虎將三壘手 Jace Jung 交易至天使 換取現金",
+      "summary": "底特律老虎將三壘手 Jace Jung 交易至洛杉磯天使，獲得現金作為補償資產。",
+      "players_moved": [
+        "Jace Jung",
+        "Cash"
+      ],
+      "team_breakdown": [
+        {
+          "team": "底特律老虎",
+          "acquired": [
+            "Cash"
+          ]
+        },
+        {
+          "team": "洛杉磯天使",
+          "acquired": [
+            "Jace Jung"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-18",
+      "raw_description": "Detroit Tigers traded 3B Jace Jung to Los Angeles Angels for cash."
+    },
+    {
+      "uid": "71eed64e2c76",
+      "date": "2026-11-18",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "坦帕灣光芒",
+        "波士頓紅襪"
+      ],
+      "headline": "光芒與紅襪完成球員互換 送出捕手 Nick Fortes 換得 Angel Roa",
+      "summary": "坦帕灣光芒將捕手 Nick Fortes 交易至波士頓紅襪，換回右投手 Angel Roa。",
+      "players_moved": [
+        "Nick Fortes",
+        "Angel Roa"
+      ],
+      "team_breakdown": [
+        {
+          "team": "坦帕灣光芒",
+          "acquired": [
+            "Angel Roa"
+          ]
+        },
+        {
+          "team": "波士頓紅襪",
+          "acquired": [
+            "Nick Fortes"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-18",
+      "raw_description": "Tampa Bay Rays traded C Nick Fortes to Boston Red Sox for RHP Angel Roa."
+    },
+    {
+      "uid": "b001850fa36e",
+      "date": "2026-11-18",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "芝加哥白襪"
+      ],
+      "headline": "補強投手陣容 白襪簽下自由球員右投 Dustin May",
+      "summary": "芝加哥白襪正式簽下自由球員右投手 Dustin May，進一步補強投球戰力。",
+      "players_moved": [
+        "Dustin May"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-18",
+      "raw_description": "Chicago White Sox signed free agent RHP Dustin May."
+    },
+    {
+      "uid": "44fc420ea84f",
+      "date": "2026-11-18",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "明尼蘇達雙城"
+      ],
+      "headline": "雙城簽下自由球員 Sonny Gray 強化投手陣容",
+      "summary": "明尼蘇達雙城宣佈簽下自由球員右投手 Sonny Gray，補強球隊輪值實力。",
+      "players_moved": [
+        "Sonny Gray"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-18",
+      "raw_description": "Minnesota Twins signed free agent RHP Sonny Gray."
+    },
+    {
+      "uid": "71354e9aa3ab",
+      "date": "2026-11-17",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "堪薩斯市皇家",
+        "波士頓紅襪"
+      ],
+      "headline": "紅襪與皇家完成交易 送出 Angel Bastardo 換取游擊手 Jack Pineda",
+      "summary": "波士頓紅襪將右投手 Angel Bastardo 交易至堪薩斯市皇家，換取游擊手 Jack Pineda。",
+      "players_moved": [
+        "Angel Bastardo",
+        "Jack Pineda"
+      ],
+      "team_breakdown": [
+        {
+          "team": "波士頓紅襪",
+          "acquired": [
+            "Jack Pineda"
+          ]
+        },
+        {
+          "team": "堪薩斯市皇家",
+          "acquired": [
+            "Angel Bastardo"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-17",
+      "raw_description": "Boston Red Sox traded RHP Angel Bastardo to Kansas City Royals for SS Jack Pineda."
+    },
+    {
+      "uid": "715dd1ca88a0",
+      "date": "2026-11-17",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "波士頓紅襪",
+        "運動家"
+      ],
+      "headline": "紅襪與運動家達成交易 送走 Raymond Burgos 換來 Kenya Huggins",
+      "summary": "波士頓紅襪將左投手 Raymond Burgos 交易至運動家，換回右投手 Kenya Huggins。",
+      "players_moved": [
+        "Raymond Burgos",
+        "Kenya Huggins"
+      ],
+      "team_breakdown": [
+        {
+          "team": "波士頓紅襪",
+          "acquired": [
+            "Kenya Huggins"
+          ]
+        },
+        {
+          "team": "運動家",
+          "acquired": [
+            "Raymond Burgos"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-17",
+      "raw_description": "Boston Red Sox traded LHP Raymond Burgos to Athletics for RHP Kenya Huggins."
+    },
+    {
+      "uid": "8a4ced6a4d0c",
+      "date": "2026-11-17",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "巴爾的摩金鶯",
+        "運動家"
+      ],
+      "headline": "金鶯與運動家發動交易 送出 Yaqui Rivera 換得 Josiah Romeo",
+      "summary": "巴爾的摩金鶯將右投手 Yaqui Rivera 交易至運動家，換取右投手 Josiah Romeo。",
+      "players_moved": [
+        "Yaqui Rivera",
+        "Josiah Romeo"
+      ],
+      "team_breakdown": [
+        {
+          "team": "巴爾的摩金鶯",
+          "acquired": [
+            "Josiah Romeo"
+          ]
+        },
+        {
+          "team": "運動家",
+          "acquired": [
+            "Yaqui Rivera"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-17",
+      "raw_description": "Baltimore Orioles traded RHP Yaqui Rivera to Athletics for RHP Josiah Romeo."
+    },
+    {
+      "uid": "5b7410d31ae4",
+      "date": "2026-11-17",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "波士頓紅襪"
+      ],
+      "headline": "波士頓紅襪簽下自由球員一壘手 Jake Bauers",
+      "summary": "波士頓紅襪宣布簽下自由球員一壘手 Jake Bauers，以此增強陣容深度與打擊選擇。",
+      "players_moved": [
+        "Jake Bauers"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-17",
+      "raw_description": "Boston Red Sox signed free agent 1B Jake Bauers."
+    },
+    {
+      "uid": "09af8e5b2bd1",
+      "date": "2026-11-17",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "底特律老虎"
+      ],
+      "headline": "底特律老虎補強牛棚 簽下自由球員右投 Emilio Pagán",
+      "summary": "底特律老虎正式簽下自由球員右投手 Emilio Pagán，盼能加深牛棚後援防線。",
+      "players_moved": [
+        "Emilio Pagán"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-17",
+      "raw_description": "Detroit Tigers signed free agent RHP Emilio Pagán."
+    },
+    {
+      "uid": "e45a4c353f0e",
+      "date": "2026-11-17",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "明尼蘇達雙城"
+      ],
+      "headline": "明尼蘇達雙城簽下自由球員捕手 Ryan Jeffers",
+      "summary": "明尼蘇達雙城宣布簽下自由球員捕手 Ryan Jeffers，為本季蹲捕戰力注入穩定戰力。",
+      "players_moved": [
+        "Ryan Jeffers"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-17",
+      "raw_description": "Minnesota Twins signed free agent C Ryan Jeffers."
+    },
+    {
+      "uid": "a94056855ad8",
+      "date": "2026-11-17",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "紐約洋基"
+      ],
+      "headline": "紐約洋基強化牛棚 簽下自由球員右投 David Bednar",
+      "summary": "紐約洋基補強投手戰力，簽下自由球員右投手 David Bednar 充實救援陣容。",
+      "players_moved": [
+        "David Bednar"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-17",
+      "raw_description": "New York Yankees signed free agent RHP David Bednar."
+    },
+    {
+      "uid": "21961fd438de",
+      "date": "2026-11-17",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [],
+      "headline": "提格雷斯德里塞進行交易 送出右投 Cam Robinson 與 Misael Tamarez 至東方公牛",
+      "summary": "提格雷斯德里塞隊進行球員交易，將右投手 Cam Robinson 與右投手 Misael Tamarez 交易至東方公牛隊。",
+      "players_moved": [
+        "Cam Robinson",
+        "Misael Tamarez"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-17",
+      "raw_description": "Tigres del Licey traded RHP Cam Robinson and RHP Misael Tamarez to Toros del Este."
+    },
+    {
+      "uid": "111a6e4a552a",
+      "date": "2026-11-16",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [],
+      "headline": "席鮑鷹發動交易 將右投 Roddery Muñoz 交易至艾斯科吉多獅子",
+      "summary": "席鮑鷹隊宣布完成交易，將右投手 Roddery Muñoz 送往艾斯科吉多獅子隊。",
+      "players_moved": [
+        "Roddery Muñoz"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-16",
+      "raw_description": "Aguilas Cibaenas traded RHP Roddery Muñoz to Leones del Escogido."
+    },
+    {
+      "uid": "c908afc46ee4",
+      "date": "2026-11-15",
+      "category": "交易",
+      "contract_info": "1換2交易",
+      "teams": [
+        "密爾瓦基釀酒人",
+        "舊金山巨人"
+      ],
+      "headline": "舊金山巨人與密爾瓦基釀酒人完成交易 右投 Ryan Walker 換取兩名右投",
+      "summary": "舊金山巨人與密爾瓦基釀酒人達成交易，巨人隊送出右投手 Ryan Walker，換得釀酒人隊右投手 Blake Holub 與右投手 Gavin Perry。",
+      "players_moved": [
+        "Ryan Walker",
+        "Blake Holub",
+        "Gavin Perry"
+      ],
+      "team_breakdown": [
+        {
+          "team": "密爾瓦基釀酒人",
+          "acquired": [
+            "Ryan Walker"
+          ]
+        },
+        {
+          "team": "舊金山巨人",
+          "acquired": [
+            "Blake Holub",
+            "Gavin Perry"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-15",
+      "raw_description": "San Francisco Giants traded RHP Ryan Walker to Milwaukee Brewers for RHP Blake Holub and RHP Gavin Perry."
+    },
+    {
+      "uid": "705ab2e0bcef",
+      "date": "2026-11-14",
+      "category": "交易",
+      "contract_info": "",
+      "teams": [
+        "德州遊騎兵",
+        "紐約大都會"
+      ],
+      "headline": "紐約大都會交易右投 Juan Arnaud 至德州遊騎兵",
+      "summary": "紐約大都會與德州遊騎兵達成協議，將右投手 Juan Arnaud 交易至遊騎兵隊。",
+      "players_moved": [
+        "Juan Arnaud"
+      ],
+      "team_breakdown": [
+        {
+          "team": "德州遊騎兵",
+          "acquired": [
+            "Juan Arnaud"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-14",
+      "raw_description": "New York Mets traded RHP Juan Arnaud to Texas Rangers."
+    },
+    {
+      "uid": "585e1c6b777d",
+      "date": "2026-11-13",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [],
+      "headline": "馬亞格斯印地安人發動交易 右外野手 Danny Ortiz 互換游擊手 Edison Mora",
+      "summary": "馬亞格斯印地安人隊將右外野手 Danny Ortiz 交易給卡瓜斯克里奧爾人隊，換取游擊手 Edison Mora。",
+      "players_moved": [
+        "Danny Ortiz",
+        "Edison Mora"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-13",
+      "raw_description": "Indios de Mayaguez traded RF Danny Ortiz to Criollos de Caguas for SS Edison Mora."
+    },
+    {
+      "uid": "66940132f0f8",
+      "date": "2026-11-12",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "亞特蘭大勇士"
+      ],
+      "headline": "亞特蘭大勇士補強後援 簽下自由球員右投 Evan Phillips",
+      "summary": "亞特蘭大勇士宣布簽下自由球員右投手 Evan Phillips，積極補強牛棚深度。",
+      "players_moved": [
+        "Evan Phillips"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-12",
+      "raw_description": "Atlanta Braves signed free agent RHP Evan Phillips."
+    },
+    {
+      "uid": "7aa47c3e586d",
+      "date": "2026-11-10",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [],
+      "headline": "安索阿特吉加勒比人簽下自由球員游擊手 Orlando Arcia",
+      "summary": "安索阿特吉加勒比人隊正式簽下自由球員游擊手 Orlando Arcia，補強內野防線。",
+      "players_moved": [
+        "Orlando Arcia"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-10",
+      "raw_description": "Caribes de Anzoategui signed free agent SS Orlando Arcia."
+    },
+    {
+      "uid": "19e828cc19e2",
+      "date": "2026-11-10",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "聖地牙哥教士"
+      ],
+      "headline": "聖地牙哥教士簽下自由球員右投 Ryan Weiss",
+      "summary": "聖地牙哥教士宣布與自由球員右投手 Ryan Weiss 簽約，持續擴充投手陣容。",
+      "players_moved": [
+        "Ryan Weiss"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-10",
+      "raw_description": "San Diego Padres signed free agent RHP Ryan Weiss."
+    },
+    {
+      "uid": "5fdd168eb0a8",
+      "date": "2026-11-06",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "舊金山巨人",
+        "華盛頓國民"
+      ],
+      "headline": "華盛頓國民與舊金山巨人交易 右投 Robert Cranz 互換左投 Reiver Sanmartin",
+      "summary": "華盛頓國民將右投手 Robert Cranz 交易給舊金山巨人，換回左投手 Reiver Sanmartin。",
+      "players_moved": [
+        "Robert Cranz",
+        "Reiver Sanmartin"
+      ],
+      "team_breakdown": [
+        {
+          "team": "舊金山巨人",
+          "acquired": [
+            "Robert Cranz"
+          ]
+        },
+        {
+          "team": "華盛頓國民",
+          "acquired": [
+            "Reiver Sanmartin"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-06",
+      "raw_description": "Washington Nationals traded RHP Robert Cranz to San Francisco Giants for LHP Reiver Sanmartin."
+    },
+    {
+      "uid": "7b3adccf5a28",
+      "date": "2026-11-05",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [],
+      "headline": "哈里斯科查羅斯與納亞里特美洲豹交易 左投 Alemao Hernandez 互換左投 Omar Sainz",
+      "summary": "哈里斯科查羅斯隊將左投手 Alemao Hernandez 交易至納亞里特美洲豹隊，換取左投手 Omar Sainz。",
+      "players_moved": [
+        "Alemao Hernandez",
+        "Omar Sainz"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-05",
+      "raw_description": "Charros de Jalisco traded LHP Alemao Hernandez to Jaguares de Nayarit for LHP Omar Sainz."
+    },
+    {
+      "uid": "266c9522b67d",
+      "date": "2026-11-03",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "波士頓紅襪",
+        "聖路易紅雀"
+      ],
+      "headline": "波士頓紅襪與聖路易紅雀達成交易 左投 Eduardo Rivera 互換右投 Juan García",
+      "summary": "波士頓紅襪將左投手 Eduardo Rivera 交易至聖路易紅雀，換得右投手 Juan García。",
+      "players_moved": [
+        "Eduardo Rivera",
+        "Juan García"
+      ],
+      "team_breakdown": [
+        {
+          "team": "聖路易紅雀",
+          "acquired": [
+            "Eduardo Rivera"
+          ]
+        },
+        {
+          "team": "波士頓紅襪",
+          "acquired": [
+            "Juan García"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-03",
+      "raw_description": "Boston Red Sox traded LHP Eduardo Rivera to St. Louis Cardinals for RHP Juan García."
+    },
+    {
+      "uid": "cc9c57c15b27",
+      "date": "2026-11-02",
+      "category": "交易",
+      "contract_info": "1換現金交易",
+      "teams": [
+        "休士頓太空人",
+        "坦帕灣光芒"
+      ],
+      "headline": "坦帕灣光芒將右投 Evan Reifert 交易至休士頓太空人換取現金",
+      "summary": "坦帕灣光芒與休士頓太空人達成交易，光芒送出右投手 Evan Reifert，獲得太空人支付的現金補償。",
+      "players_moved": [
+        "Evan Reifert",
+        "Cash"
+      ],
+      "team_breakdown": [
+        {
+          "team": "休士頓太空人",
+          "acquired": [
+            "Evan Reifert"
+          ]
+        },
+        {
+          "team": "坦帕灣光芒",
+          "acquired": [
+            "Cash"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-02",
+      "raw_description": "Tampa Bay Rays traded RHP Evan Reifert to Houston Astros for cash."
+    },
+    {
+      "uid": "9691b534881e",
+      "date": "2026-11-02",
+      "category": "自由球員簽約",
+      "contract_info": "",
+      "teams": [
+        "底特律老虎"
+      ],
+      "headline": "底特律老虎簽下自由球員右投 Jacob Waguespack",
+      "summary": "底特律老虎官方宣布與自由球員右投手 Jacob Waguespack 完成簽約，補強投手陣容深度。",
+      "players_moved": [
+        "Jacob Waguespack"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-02",
+      "raw_description": "Detroit Tigers signed free agent RHP Jacob Waguespack."
+    },
+    {
+      "uid": "76d24f0a353f",
+      "date": "2026-11-02",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [],
+      "headline": "多明尼加冬盟埃斯科吉多獅子送出右投 Domingo Acevedo 至埃斯特公牛",
+      "summary": "多明尼加冬季聯盟 Leones del Escogido 與 Toros del Este 達成交易，獅子隊將右投手 Domingo Acevedo 送往東部公牛隊。",
+      "players_moved": [
+        "Domingo Acevedo"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-02",
+      "raw_description": "Leones del Escogido traded RHP Domingo Acevedo to Toros del Este."
+    },
+    {
+      "uid": "f00f153ef480",
+      "date": "2026-11-01",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "舊金山巨人",
+        "華盛頓國民"
+      ],
+      "headline": "舊金山巨人與華盛頓國民完成交易 2B Nate Furman 互換 LHP Tony Neubeck",
+      "summary": "舊金山巨人與華盛頓國民進行球員交易，巨人隊送出二壘手 Nate Furman，獲得國民隊左投手 Tony Neubeck。",
+      "players_moved": [
+        "Nate Furman",
+        "Tony Neubeck"
+      ],
+      "team_breakdown": [
+        {
+          "team": "華盛頓國民",
+          "acquired": [
+            "Nate Furman"
+          ]
+        },
+        {
+          "team": "舊金山巨人",
+          "acquired": [
+            "Tony Neubeck"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-11-01",
+      "raw_description": "San Francisco Giants traded 2B Nate Furman to Washington Nationals for LHP Tony Neubeck."
+    },
+    {
+      "uid": "800d233dbc38",
+      "date": "2026-10-29",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "波士頓紅襪",
+        "運動家"
+      ],
+      "headline": "運動家與波士頓紅襪達成交易 右投 Jareth Rayo 換取外野手 Nate Eaton",
+      "summary": "運動家將右投手 Jareth Rayo 交易至波士頓紅襪，換回左外野手 Nate Eaton。",
+      "players_moved": [
+        "Jareth Rayo",
+        "Nate Eaton"
+      ],
+      "team_breakdown": [
+        {
+          "team": "波士頓紅襪",
+          "acquired": [
+            "Jareth Rayo"
+          ]
+        },
+        {
+          "team": "運動家",
+          "acquired": [
+            "Nate Eaton"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-10-29",
+      "raw_description": "Athletics traded RHP Jareth Rayo to Boston Red Sox for LF Nate Eaton."
+    },
+    {
+      "uid": "2c732f03595e",
+      "date": "2026-10-29",
+      "category": "交易",
+      "contract_info": "1換現金交易",
+      "teams": [
+        "底特律老虎",
+        "波士頓紅襪"
+      ],
+      "headline": "波士頓紅襪將游擊手 Tsung-Che Cheng 交易至底特律老虎換取現金",
+      "summary": "波士頓紅襪與底特律老虎達成協議，將台灣內野手 Tsung-Che Cheng 送至老虎隊，並獲得現金補償。",
+      "players_moved": [
+        "Tsung-Che Cheng",
+        "Cash"
+      ],
+      "team_breakdown": [
+        {
+          "team": "底特律老虎",
+          "acquired": [
+            "Tsung-Che Cheng"
+          ]
+        },
+        {
+          "team": "波士頓紅襪",
+          "acquired": [
+            "Cash"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-10-29",
+      "raw_description": "Boston Red Sox traded SS Tsung-Che Cheng to Detroit Tigers for cash."
+    },
+    {
+      "uid": "b131f222b850",
+      "date": "2026-10-27",
+      "category": "交易",
+      "contract_info": "2換3交易",
+      "teams": [],
+      "headline": "委內瑞拉冬盟蘇利亞老鷹與瓜伊拉鯊魚完成 2換3 大型投手交易",
+      "summary": "委內瑞拉冬季聯盟 Aguilas del Zulia 與 Tiburones de La Guaira 完成多名投手交易，老鷹隊送出 Jorgan Cavanerio 與 Pedro Rodriguez，換得 Anthony Escobar、Pedro Garcia 及 Nelvis Ochoa 三名右投手。",
+      "players_moved": [
+        "Jorgan Cavanerio",
+        "Pedro Rodriguez",
+        "Anthony Escobar",
+        "Pedro Garcia",
+        "Nelvis Ochoa"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-10-27",
+      "raw_description": "Aguilas del Zulia traded RHP Jorgan Cavanerio and RHP Pedro Rodriguez to Tiburones de La Guaira for RHP Anthony Escobar, RHP Pedro Garcia and RHP Nelvis Ochoa."
+    },
+    {
+      "uid": "3e53829ddc2a",
+      "date": "2026-10-01",
+      "category": "交易",
+      "contract_info": "PTBNL交易",
+      "teams": [
+        "亞利桑那響尾蛇",
+        "聖路易紅雀"
+      ],
+      "headline": "亞利桑那響尾蛇送出右投 Brian Curley 至聖路易紅雀 兌現 Lars Nootbaar 交易後續指定球員",
+      "summary": "亞利桑那響尾蛇將右投手 Brian Curley 交易給聖路易紅雀，作為先前 Lars Nootbaar 交易案中的日後指定球員（PTBNL）。",
+      "players_moved": [
+        "Brian Curley",
+        "Lars Nootbaar"
+      ],
+      "team_breakdown": [
+        {
+          "team": "聖路易紅雀",
+          "acquired": [
+            "Brian Curley"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-10-01",
+      "raw_description": "Arizona Diamondbacks traded RHP Brian Curley to St. Louis Cardinals. Player named later in the Lars Nootbaar trade."
+    }
+  ]
+}
