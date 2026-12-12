@@ -22,27 +22,28 @@ body {
   z-index: 50;
 }
 
-.container {
-  max-width: 960px;
+.page-wrapper {
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 48px 20px 80px;
+  padding: 36px 20px 80px;
 }
 
+/* 頁首 */
 .hero-header {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   align-items: flex-end;
   gap: 16px;
-  padding-bottom: 24px;
-  margin-bottom: 28px;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
   border-bottom: 1px solid #1e293b;
 }
 
 .badge-row {
   display: flex;
   gap: 8px;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .badge-mlb {
@@ -67,7 +68,7 @@ body {
 }
 
 .main-title {
-  font-size: 32px;
+  font-size: 30px;
   font-weight: 800;
   letter-spacing: -0.02em;
   background: linear-gradient(to right, #ffffff, #94a3b8);
@@ -75,11 +76,17 @@ body {
   -webkit-text-fill-color: transparent;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .update-box {
   background: #0f172a;
   border: 1px solid #1e293b;
-  padding: 10px 16px;
-  border-radius: 12px;
+  padding: 8px 14px;
+  border-radius: 10px;
   font-size: 13px;
   color: #94a3b8;
 }
@@ -89,16 +96,134 @@ body {
   font-weight: 700;
 }
 
-.filter-panel {
+.map-toggle-btn {
+  background: #131e36;
+  color: #93c5fd;
+  border: 1px solid #3b82f6;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.map-toggle-btn:hover,
+.map-toggle-btn.active {
+  background: #002D72;
+  color: #ffffff;
+}
+
+/* 互動式美國地圖區塊 */
+.map-panel {
+  background: radial-gradient(circle at center, #0f1c36 0%, #09101f 100%);
+  border: 1px solid #1e293b;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.map-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.map-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #e2e8f0;
+}
+
+.map-hint {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.map-svg-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.team-pin {
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.team-pin:hover circle.pin-dot {
+  r: 8.5;
+  stroke: #ffffff;
+  stroke-width: 2.5;
+}
+
+/* 主體雙欄佈局（左側欄 + 右側戰報區） */
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 左側欄 Sidebar */
+.sidebar {
+  position: sticky;
+  top: 20px;
   background: #0d1526;
   border: 1px solid #1e293b;
   border-radius: 16px;
-  padding: 22px;
-  margin-bottom: 24px;
-  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+  padding: 18px;
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 18px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    position: static;
+    max-height: none;
+  }
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+.sidebar-group {
+  border-top: 1px solid #1a243b;
+  padding-top: 14px;
+}
+
+.sidebar-group:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.sidebar-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  color: #94a3b8;
+  margin-bottom: 8px;
+  letter-spacing: 0.04em;
 }
 
 .search-wrap {
@@ -110,105 +235,81 @@ body {
   background: #060b14;
   border: 1px solid #334155;
   color: #f8fafc;
-  padding: 12px 16px;
-  border-radius: 12px;
-  font-size: 15px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 13.5px;
   outline: none;
-  transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .search-input:focus {
   border-color: #E31937;
-  box-shadow: 0 0 0 3px rgba(227, 25, 55, 0.2);
 }
 
 .clear-btn {
   position: absolute;
-  right: 12px;
+  right: 8px;
   top: 50%;
   transform: translateY(-50%);
   background: #1e293b;
   color: #cbd5e1;
   border: none;
-  padding: 4px 10px;
-  border-radius: 6px;
-  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 11px;
   cursor: pointer;
 }
 
-.filter-section {
-  border-top: 1px solid #1a243b;
-  padding-top: 16px;
-}
-
-.filter-header-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 10px;
-}
-
-.filter-label {
-  font-size: 12px;
-  color: #94a3b8;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-}
-
-.toggle-btn {
-  background: none;
-  border: none;
-  color: #60a5fa;
-  font-size: 12px;
-  cursor: pointer;
-  font-weight: 600;
-}
-
-.date-controls {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-}
-
-.preset-group {
+.pill-grid {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
 }
 
-.preset-btn {
+.filter-pill {
   background: #131e36;
   color: #cbd5e1;
   border: 1px solid #263554;
-  padding: 6px 12px;
+  padding: 5px 10px;
   border-radius: 8px;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: all 0.15s;
 }
 
-.preset-btn:hover {
+.filter-pill:hover {
   background: #1e2f52;
   color: #fff;
 }
 
-.preset-btn.active {
+.filter-pill.active {
   background: #002D72;
   color: #fff;
   border-color: #60a5fa;
 }
 
-.custom-date-box {
+.filter-pill.active-red {
+  background: #E31937;
+  color: #fff;
+  border-color: #ff4d67;
+}
+
+.custom-date-col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+  background: #060b14;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #1e293b;
+}
+
+.date-row {
   display: flex;
   align-items: center;
-  gap: 8px;
-  background: #060b14;
-  padding: 4px 10px;
-  border-radius: 8px;
-  border: 1px solid #263554;
-  font-size: 13px;
+  justify-content: space-between;
+  font-size: 12px;
   color: #94a3b8;
 }
 
@@ -217,85 +318,69 @@ body {
   border: none;
   color: #f1f5f9;
   font-family: monospace;
-  font-size: 13px;
+  font-size: 12px;
   outline: none;
   color-scheme: dark;
 }
 
-.league-group {
-  margin-bottom: 12px;
-}
-
-.league-group:last-child {
-  margin-bottom: 0;
-}
-
-.league-tag {
+.league-title {
   font-size: 11px;
   color: #64748b;
   font-weight: 700;
-  margin-bottom: 6px;
-}
-
-.team-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+  margin: 10px 0 6px;
 }
 
 .team-btn {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
   background: #131e36;
   color: #cbd5e1;
   border: 1px solid #263554;
-  padding: 5px 11px;
-  border-radius: 8px;
-  font-size: 12.5px;
+  padding: 4px 9px;
+  border-radius: 7px;
+  font-size: 12px;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.team-btn.has-news {
-  border-color: #3b5280;
-  color: #f8fafc;
 }
 
 .team-btn.no-news {
-  opacity: 0.55;
+  opacity: 0.5;
 }
 
 .team-btn:hover {
   opacity: 1;
   background: #1e2f52;
-  color: #ffffff;
 }
 
 .team-btn.active {
   opacity: 1;
   background: #E31937;
-  color: #ffffff;
+  color: #fff;
   border-color: #ff4d67;
-  box-shadow: 0 4px 12px rgba(227, 25, 55, 0.35);
 }
 
 .team-count {
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.16);
   font-size: 10px;
-  padding: 1px 5px;
+  padding: 0 5px;
   border-radius: 999px;
 }
 
+/* 右側戰報內容區 */
 .status-bar {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
   font-size: 13px;
   color: #94a3b8;
   margin-bottom: 16px;
-  padding: 0 4px;
+  background: #0d1526;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid #1e293b;
 }
 
 .reset-link {
@@ -305,11 +390,12 @@ body {
   text-decoration: underline;
   cursor: pointer;
   font-size: 13px;
+  font-weight: 600;
 }
 
 .empty-box {
   text-align: center;
-  padding: 56px 20px;
+  padding: 60px 20px;
   background: #0d1526;
   border: 1px solid #1e293b;
   border-radius: 16px;
@@ -325,7 +411,7 @@ body {
 .card-list {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 16px;
 }
 
 .trade-card {
@@ -333,7 +419,7 @@ body {
   border: 1px solid #1e293b;
   border-left: 4px solid #002D72;
   border-radius: 16px;
-  padding: 24px;
+  padding: 22px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
@@ -350,20 +436,62 @@ body {
   align-items: center;
   flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
-.card-teams {
+.card-tags-left {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  align-items: center;
+  gap: 6px;
+}
+
+.cat-badge {
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 6px;
+}
+
+.cat-trade {
+  background: rgba(227, 25, 55, 0.2);
+  color: #fda4af;
+  border: 1px solid rgba(227, 25, 55, 0.45);
+}
+
+.cat-fa {
+  background: rgba(16, 185, 129, 0.18);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+}
+
+.cat-ext {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.cat-other {
+  background: rgba(148, 163, 184, 0.15);
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+.contract-badge {
+  background: #1e293b;
+  color: #fbbf24;
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 6px;
 }
 
 .card-team-tag {
   background: rgba(0, 45, 114, 0.75);
   color: #93c5fd;
   border: 1px solid rgba(59, 130, 246, 0.4);
-  padding: 4px 10px;
+  padding: 3px 9px;
   border-radius: 6px;
   font-size: 12px;
   font-weight: 700;
@@ -380,23 +508,23 @@ body {
   font-size: 12px;
   color: #94a3b8;
   background: #060b14;
-  padding: 4px 10px;
+  padding: 3px 9px;
   border-radius: 6px;
   border: 1px solid #1e293b;
 }
 
 .card-headline {
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 700;
   color: #ffffff;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
   line-height: 1.4;
 }
 
 .card-summary {
-  font-size: 15px;
+  font-size: 14.5px;
   color: #cbd5e1;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   line-height: 1.7;
 }
 
@@ -405,14 +533,14 @@ body {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  padding-top: 14px;
+  padding-top: 12px;
   border-top: 1px solid #1e293b;
 }
 
 .player-label {
   font-size: 12px;
   font-weight: 700;
-  color: #fbbf24;
+  color: #94a3b8;
 }
 
 .player-chip {
@@ -422,10 +550,11 @@ body {
   padding: 4px 10px;
   border-radius: 6px;
   font-size: 12px;
+  font-weight: 600;
   cursor: pointer;
-  transition: background 0.15s;
 }
 
 .player-chip:hover {
   background: #23355c;
+  color: #ffffff;
 }
