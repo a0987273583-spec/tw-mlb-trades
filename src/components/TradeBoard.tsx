@@ -1,8 +1,14 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
+
+export interface TeamAssetBreakdown {
+  team: string;
+  acquired: string[];
+}
 
 export interface TradeItem {
+  uid?: string;
   date: string;
   category?: string;
   contract_info?: string;
@@ -10,6 +16,11 @@ export interface TradeItem {
   headline: string;
   summary: string;
   players_moved: string[];
+  team_breakdown?: TeamAssetBreakdown[];
+  official_status?: string;
+  source_name?: string;
+  source_url?: string;
+  raw_description?: string;
 }
 
 export interface TradeReport {
@@ -26,7 +37,6 @@ interface TeamMapNode {
   color: string;
 }
 
-// 30 支大聯盟球隊在 SVG 美國本土座標系 (viewBox 0 0 800 460) 的精準位置
 const MLB_MAP_TEAMS: TeamMapNode[] = [
   // 美聯 AL
   { name: "西雅圖水手", short: "SEA", league: "AL", x: 105, y: 55, color: "#005C5C" },
@@ -109,6 +119,29 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
   const [showMap, setShowMap] = useState<boolean>(true);
   const [hoveredTeam, setHoveredTeam] = useState<string | null>(null);
 
+  // 詳細資訊彈出視窗狀態
+  const [activeTrade, setActiveTrade] = useState<TradeItem | null>(null);
+
+  // 監聽 Esc 鍵關閉彈出視窗，並鎖定背景捲動避免關閉後跳頁
+  useEffect(() => {
+    if (!activeTrade) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        setActiveTrade(null);
+      }
+    };
+
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", handleKeyDown);
+    };
+  }, [activeTrade]);
+
   const normalizedTrades = useMemo(() => {
     return report.trades.map((trade) => ({
       ...trade,
@@ -117,6 +150,10 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
       headline: trade.headline.replaceAll("奧克蘭運動家", "運動家"),
       summary: trade.summary.replaceAll("奧克蘭運動家", "運動家"),
       players_moved: (trade.players_moved || []).map(formatEnglishPlayer),
+      team_breakdown: (trade.team_breakdown || []).map((bd) => ({
+        team: normalizeTeamName(bd.team),
+        acquired: (bd.acquired || []).map(formatEnglishPlayer),
+      })),
     }));
   }, [report.trades]);
 
@@ -238,7 +275,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
 
             <div className="map-svg-wrap">
               <svg viewBox="0 0 800 440" style={{ width: "100%", height: "auto", display: "block" }}>
-                {/* 美國本土簡約輪廓背景 */}
                 <path
                   d="M 62,42 L 220,42 L 450,55 L 570,95 L 665,105 L 755,88 L 768,125 L 718,175 L 685,235 L 642,315 L 662,412 L 622,415 L 598,342 L 505,342 L 450,375 L 395,385 L 352,332 L 265,332 L 195,312 L 112,298 L 62,215 L 52,115 Z"
                   fill="#0b1528"
@@ -246,13 +282,11 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
                   strokeWidth="2.5"
                   strokeLinejoin="round"
                 />
-                {/* 經緯裝飾網格線 */}
                 <line x1="50" y1="150" x2="770" y2="150" stroke="#13223d" strokeDasharray="4 4" />
                 <line x1="50" y1="280" x2="770" y2="280" stroke="#13223d" strokeDasharray="4 4" />
                 <line x1="270" y1="35" x2="270" y2="410" stroke="#13223d" strokeDasharray="4 4" />
                 <line x1="530" y1="35" x2="530" y2="410" stroke="#13223d" strokeDasharray="4 4" />
 
-                {/* 30 支球隊互動節點 */}
                 {MLB_MAP_TEAMS.map((team) => {
                   const count = teamCounts[team.name] || 0;
                   const isSelected = selectedTeam === team.name;
@@ -304,10 +338,9 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
           </section>
         )}
 
-        {/* 雙欄儀表板主體：左側固定側邊欄 + 右側戰報區 */}
+        {/* 雙欄儀表板主體 */}
         <div className="dashboard-layout">
           <aside className="sidebar">
-            {/* 1. 關鍵字搜尋 */}
             <div className="sidebar-group">
               <span className="sidebar-label">搜尋球員或關鍵字</span>
               <div className="search-wrap">
@@ -326,7 +359,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
               </div>
             </div>
 
-            {/* 2. 異動類型篩選 */}
             <div className="sidebar-group">
               <span className="sidebar-label">異動類型篩選</span>
               <div className="pill-grid">
@@ -342,7 +374,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
               </div>
             </div>
 
-            {/* 3. 日期範圍篩選 */}
             <div className="sidebar-group">
               <span className="sidebar-label">日期範圍</span>
               <div className="pill-grid">
@@ -389,7 +420,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
               </div>
             </div>
 
-            {/* 4. 完整 30 支球隊側欄選單 */}
             <div className="sidebar-group">
               <span className="sidebar-label">選擇球隊（30 隊）</span>
               <div style={{ marginBottom: "8px" }}>
@@ -426,7 +456,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
             </div>
           </aside>
 
-          {/* 右側主戰報流 */}
           <main>
             <div className="status-bar">
               <span>
@@ -450,7 +479,19 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
             ) : (
               <div className="card-list">
                 {filteredTrades.map((trade, index) => (
-                  <article key={index} className="trade-card">
+                  <article
+                    key={trade.uid || index}
+                    className="trade-card clickable"
+                    role="button"
+                    tabIndex={0}
+                    onClick={() => setActiveTrade(trade)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        setActiveTrade(trade);
+                      }
+                    }}
+                  >
                     <div className="card-top">
                       <div className="card-tags-left">
                         <span className={getCategoryClass(trade.category || "")}>
@@ -464,7 +505,10 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
                         {trade.teams.map((team, idx) => (
                           <button
                             key={idx}
-                            onClick={() => setSelectedTeam(team)}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setSelectedTeam(team);
+                            }}
                             className="card-team-tag"
                           >
                             {team}
@@ -483,7 +527,10 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
                         {trade.players_moved.map((player, pIdx) => (
                           <button
                             key={pIdx}
-                            onClick={() => setSearchQuery(player)}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setSearchQuery(player);
+                            }}
                             className="player-chip"
                           >
                             {player}
@@ -491,6 +538,10 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
                         ))}
                       </div>
                     )}
+
+                    <div className="card-footer-hint">
+                      點擊查看完整交易籌碼與官方公告詳情 →
+                    </div>
                   </article>
                 ))}
               </div>
@@ -498,6 +549,159 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
           </main>
         </div>
       </div>
+
+      {/* 交易詳細資訊彈出式視窗 (Modal) */}
+      {activeTrade && (
+        <div
+          className="modal-backdrop"
+          onClick={() => setActiveTrade(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="modal-headline"
+        >
+          <div
+            className="modal-dialog"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* 視窗頂部：分類標籤與關閉按鈕 */}
+            <div className="modal-header">
+              <div className="card-tags-left">
+                <span className={getCategoryClass(activeTrade.category || "")}>
+                  {activeTrade.category || "異動快報"}
+                </span>
+                {activeTrade.contract_info && (
+                  <span className="contract-badge">
+                    💰 {activeTrade.contract_info}
+                  </span>
+                )}
+                {activeTrade.teams.map((team, idx) => (
+                  <span key={idx} className="card-team-tag" style={{ cursor: "default" }}>
+                    {team}
+                  </span>
+                ))}
+              </div>
+              <button
+                className="modal-close-btn"
+                onClick={() => setActiveTrade(null)}
+                aria-label="關閉詳細資訊視窗"
+                title="關閉 (Esc)"
+              >
+                ✕
+              </button>
+            </div>
+
+            {/* 視窗內容捲動區 */}
+            <div className="modal-body">
+              <h2 id="modal-headline" className="modal-title">
+                {activeTrade.headline}
+              </h2>
+
+              {/* 基本資料網格：公告日期、異動類型、涉及球隊、官方確認狀態 */}
+              <div className="modal-meta-grid">
+                <div className="meta-item">
+                  <span className="meta-label">公告日期</span>
+                  <span className="meta-value" style={{ fontFamily: "monospace" }}>
+                    {activeTrade.date || "尚無資料"}
+                  </span>
+                </div>
+                <div className="meta-item">
+                  <span className="meta-label">異動類型</span>
+                  <span className="meta-value">
+                    {activeTrade.category || "尚無資料"}
+                  </span>
+                </div>
+                <div className="meta-item">
+                  <span className="meta-label">涉及球隊</span>
+                  <span className="meta-value">
+                    {activeTrade.teams && activeTrade.teams.length > 0
+                      ? activeTrade.teams.join("、")
+                      : "尚無資料"}
+                  </span>
+                </div>
+                <div className="meta-item">
+                  <span className="meta-label">確認狀態</span>
+                  <span className="meta-value status-verified">
+                    ● {activeTrade.official_status || "MLB 官方異動紀錄確認"}
+                  </span>
+                </div>
+              </div>
+
+              {/* 完整交易摘要 */}
+              <div className="modal-section">
+                <div className="modal-section-title">完整交易／簽約摘要</div>
+                <p className="modal-summary-text">
+                  {activeTrade.summary || "尚無資料"}
+                </p>
+              </div>
+
+              {/* 交易雙方各自取得資產拆解（僅在原始資料有明確拆解時顯示） */}
+              {activeTrade.team_breakdown && activeTrade.team_breakdown.length > 0 && (
+                <div className="modal-section">
+                  <div className="modal-section-title">交易雙方取得資產明細</div>
+                  <div className="breakdown-grid">
+                    {activeTrade.team_breakdown.map((bd, idx) => (
+                      <div key={idx} className="breakdown-card">
+                        <div className="breakdown-team">
+                          <span>{bd.team}</span>
+                          <span className="breakdown-tag">獲得資產</span>
+                        </div>
+                        <ul className="breakdown-list">
+                          {bd.acquired.map((asset, aIdx) => (
+                            <li key={aIdx}>{asset}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* 異動球員及交易資產標籤 */}
+              <div className="modal-section">
+                <div className="modal-section-title">異動球員及交易資產</div>
+                {activeTrade.players_moved && activeTrade.players_moved.length > 0 ? (
+                  <div className="card-players" style={{ borderTop: "none", paddingTop: 0 }}>
+                    {activeTrade.players_moved.map((player, pIdx) => (
+                      <span key={pIdx} className="player-chip" style={{ cursor: "default" }}>
+                        {player}
+                      </span>
+                    ))}
+                  </div>
+                ) : (
+                  <div style={{ fontSize: "13.5px", color: "#64748b" }}>尚無資料</div>
+                )}
+              </div>
+
+              {/* MLB 官方英文公告原文（有提供時顯示） */}
+              {activeTrade.raw_description && (
+                <div className="modal-section">
+                  <div className="modal-section-title">MLB 官方英文公告原文</div>
+                  <div className="raw-quote-box">
+                    {activeTrade.raw_description}
+                  </div>
+                </div>
+              )}
+            </div>
+
+            {/* 視窗底部：消息來源連結與最後更新時間 */}
+            <div className="modal-footer">
+              <div>
+                來源：{activeTrade.source_name || "MLB Stats API 官方交易公告"} ｜ 資料庫更新：{report.updated_at}
+              </div>
+              {activeTrade.source_url && (
+                <a
+                  href={activeTrade.source_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="source-link-btn"
+                >
+                  查看官方公告頁面 ↗
+                </a>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
     </>
   );
 }
