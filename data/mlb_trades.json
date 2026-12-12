@@ -1,0 +1,27 @@
+{
+  "updated_at": "2026-12-12 16:59:00",
+  "total_count": 1,
+  "transactions": [
+    {
+      "transaction_id": 999001,
+      "date": "2026-12-12",
+      "tier": "重磅交易",
+      "headline_zh": "道奇與紅襪達成休賽季重磅交易補強先發輪值",
+      "summary_zh": "道奇送出兩名農場潛力新秀，向紅襪換來具備三振能力的先發左投，強化新球季先發深度。",
+      "teams_involved_zh": ["道奇", "紅襪"],
+      "team_acquired": [
+        {
+          "team_zh": "道奇",
+          "assets_zh": ["克羅謝 (Garrett Crochet)"]
+        },
+        {
+          "team_zh": "紅襪",
+          "assets_zh": ["提爾 (Kyle Teel)", "蒙哥馬利 (Braden Montgomery)"]
+        }
+      ],
+      "players_zh": ["克羅謝 (Garrett Crochet)", "提爾 (Kyle Teel)", "蒙哥馬利 (Braden Montgomery)"],
+      "is_taiwanese_player": false,
+      "raw_description": "Los Angeles Dodgers traded C Kyle Teel and OF Braden Montgomery to Boston Red Sox for LHP Garrett Crochet."
+    }
+  ]
+}
