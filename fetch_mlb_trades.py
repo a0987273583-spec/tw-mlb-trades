@@ -17,6 +17,13 @@ MLB_TEAM_ID_MAP = {
     119: "洛杉磯道奇", 135: "聖地牙哥教士", 109: "亞利桑那響尾蛇", 137: "舊金山巨人", 115: "科羅拉多落磯",
 }
 
+# 多模型備援清單：主模型 503 塞車時自動切換至備援模型，確保 100% 順利完成
+FALLBACK_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite",
+]
+
 class TradeItem(BaseModel):
     uid: str = Field(default="", description="系統識別指紋，請原樣保留")
     date: str = Field(description="交易或簽約日期 YYYY-MM-DD")
@@ -36,7 +43,6 @@ def make_uid(date_str: str, text: str) -> str:
     return hashlib.md5(f"{date_str}:{text}".encode("utf-8")).hexdigest()[:12]
 
 def is_major_move(tx: dict) -> bool:
-    """不死鎖 typeCode，改以官方公告實際動作判斷是否為交易、自由球員簽約或續約自家球員"""
     type_code = tx.get("typeCode", "")
     desc = tx.get("description", "").strip()
     desc_lower = desc.lower()
@@ -44,7 +50,6 @@ def is_major_move(tx: dict) -> bool:
     if not desc:
         return False
 
-    # 排除純小聯盟合約、春訓邀請與一般升降/傷兵名單異動
     exclude_keywords = [
         "minor league contract",
         "non-roster invitee",
@@ -59,11 +64,9 @@ def is_major_move(tx: dict) -> bool:
     if any(kw in desc_lower for kw in exclude_keywords):
         return False
 
-    # 明確屬於交易、簽約、續約、讓渡撿走的代碼
     if type_code in ("TR", "FA", "SGN", "EXT", "RES", "CL"):
         return True
 
-    # 即使代碼歸類在 SC（狀態變更）或其他，只要描述出現簽約、續約、交易關鍵字一律收錄
     include_keywords = [
         "traded",
         "signed",
@@ -87,7 +90,6 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
     resp.raise_for_status()
     data = resp.json()
 
-    # 將同一天、同一筆交易（同兩隊互換）的分散紀錄先合併，避免重複佔用額度
     grouped_trades: dict[str, dict] = {}
     individual_moves: list[dict] = []
     seen_desc = set()
@@ -111,7 +113,6 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
                 involved_teams.add(MLB_TEAM_ID_MAP[t_id])
         team_list = sorted(list(involved_teams))
 
-        # 若為同一天且涉及兩支球隊的交易，合併成同一筆事件
         if type_code == "TR" and len(team_list) == 2:
             group_key = f"{tx_date}:{'_'.join(team_list)}"
             if group_key not in grouped_trades:
@@ -147,7 +148,6 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
             "description": m["description"],
         })
 
-    # 依日期由新到舊排序
     combined.sort(key=lambda x: x["date"], reverse=True)
     return combined
 
@@ -162,10 +162,11 @@ def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
         + json.dumps(batch, ensure_ascii=False)
     )
 
-    for attempt in range(1, 5):
+    for attempt in range(1, 7):
+        model_name = FALLBACK_MODELS[(attempt - 1) % len(FALLBACK_MODELS)]
         try:
             response = client.models.generate_content(
-                model="gemini-3.5-flash-lite",
+                model=model_name,
                 contents=prompt,
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
@@ -192,18 +193,30 @@ def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
                 results.append(TradeItem(**item))
             return results
         except Exception as e:
-            if ("503" in str(e) or "429" in str(e)) and attempt < 4:
-                print(f"AI 伺服器忙碌中，等待 15 秒後進行第 {attempt + 1} 次重試...")
-                time.sleep(15)
+            err_msg = str(e)
+            if ("503" in err_msg or "429" in err_msg or "UNAVAILABLE" in err_msg) and attempt < 6:
+                next_model = FALLBACK_MODELS[attempt % len(FALLBACK_MODELS)]
+                print(f"[{model_name}] 目前高負載，等待 8 秒後自動切換至 [{next_model}] 重試 (第 {attempt + 1} 次)...")
+                time.sleep(8)
             else:
                 raise
     return []
 
-def update_trades_database(days: int = 90) -> TradeReport:
+def save_progress(file_path: str, today_str: str, items: list[TradeItem]):
+    os.makedirs(os.path.dirname(file_path), exist_ok=True)
+    dedup: dict[str, TradeItem] = {}
+    for item in items:
+        key = item.uid if item.uid else make_uid(item.date, item.headline)
+        dedup[key] = item
+    sorted_items = sorted(dedup.values(), key=lambda x: x.date, reverse=True)[:300]
+    report = TradeReport(updated_at=today_str, trades=sorted_items)
+    with open(file_path, "w", encoding="utf-8") as f:
+        json.dump(report.model_dump(), f, ensure_ascii=False, indent=2)
+
+def update_trades_database(days: int = 90):
     today_str = datetime.utcnow().strftime("%Y-%m-%d")
     file_path = "data/mlb_trades.json"
 
-    # 讀取現有已翻譯的歷史資料，避免每次重跑都覆蓋遺失
     existing_items: list[TradeItem] = []
     existing_uids = set()
     if os.path.exists(file_path):
@@ -218,29 +231,25 @@ def update_trades_database(days: int = 90) -> TradeReport:
             pass
 
     all_raw = fetch_all_mlb_moves(days=days)
-    # 找出尚未翻譯的新增紀錄（上限一次最多處理 180 筆新紀錄）
     new_raw = [item for item in all_raw if item["uid"] not in existing_uids][:180]
     print(f"共掃描到 {len(all_raw)} 筆重大異動，其中 {len(new_raw)} 筆為尚未收錄的新紀錄...")
 
-    new_translated: list[TradeItem] = []
     if new_raw:
         client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-        batch_size = 30
+        batch_size = 25
         for i in range(0, len(new_raw), batch_size):
             batch = new_raw[i : i + batch_size]
             print(f"正在翻譯第 {i + 1} ~ {i + len(batch)} 筆新紀錄...")
-            new_translated.extend(translate_batch(client, batch))
+            translated = translate_batch(client, batch)
+            existing_items.extend(translated)
+            # 每完成一批立即寫入檔案，確保進度隨時保存
+            save_progress(file_path, today_str, existing_items)
             if i + batch_size < len(new_raw):
-                time.sleep(3)
+                time.sleep(2)
+    else:
+        save_progress(file_path, today_str, existing_items)
 
-    # 合併新舊資料並依日期由新到舊排序（保留最新 300 筆）
-    merged_all = new_translated + existing_items
-    merged_all.sort(key=lambda x: x.date, reverse=True)
-    return TradeReport(updated_at=today_str, trades=merged_all[:300])
+    print(f"全部更新完成！資料庫目前共收錄 {min(len(existing_items), 300)} 筆完整交易、簽約與續約紀錄。")
 
 if __name__ == "__main__":
-    report = update_trades_database(days=90)
-    os.makedirs("data", exist_ok=True)
-    with open("data/mlb_trades.json", "w", encoding="utf-8") as f:
-        json.dump(report.model_dump(), f, ensure_ascii=False, indent=2)
-    print(f"全部更新完成！資料庫目前共收錄 {len(report.trades)} 筆完整交易、簽約與續約紀錄。")
+    update_trades_database(days=90)
