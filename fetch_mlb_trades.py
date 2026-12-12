@@ -43,7 +43,7 @@ def fetch_recent_mlb_trades(days: int = 30) -> list[dict]:
                     "description": desc
                 })
     trades.reverse()
-return trades[:30]
+    return trades[:30]
 
 def translate_and_structure(raw_trades: list[dict]) -> TradeReport:
     today_str = datetime.utcnow().strftime("%Y-%m-%d")
