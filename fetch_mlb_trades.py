@@ -23,15 +23,24 @@ MODELS = [
     "gemini-3.5-flash",
 ]
 
+class TeamAssetBreakdown(BaseModel):
+    team: str = Field(description="球隊標準繁體中文名稱")
+    acquired: list[str] = Field(description="該隊在此筆交易中獲得的球員或資產（英文原名與資產類型如 PTBNL、現金），若無明確資產則留空")
+
 class TradeItem(BaseModel):
     uid: str = Field(default="", description="系統識別指紋，請原樣保留")
     date: str = Field(description="交易或簽約日期 YYYY-MM-DD")
     category: str = Field(description="異動類型，僅能從 ['交易', '自由球員簽約', '續約／留人', '讓渡／其他'] 四選一")
-    contract_info: str = Field(default="", description="合約年限與金額重點（例如 '3年 $90M'、'1年合約'、'多換一交易'），若無確切金額則寫年限或交易形式，不可編造數字")
+    contract_info: str = Field(default="", description="合約年限與金額重點（例如 '2年 $30M'、'3換1交易'），僅能根據官方資料填寫，無則留空")
     teams: list[str] = Field(description="涉及球隊標準繁體中文名稱")
     headline: str = Field(description="台灣專業棒球媒體風格的繁體中文標題，球員人名必須使用官方英文原文")
-    summary: str = Field(description="台灣球迷習慣的繁體中文交易/簽約/續約摘要與籌碼分析，約 80-120 字，所有球員人名必須保留英文原文")
-    players_moved: list[str] = Field(description="異動球員名單，僅填寫官方英文原名（例如 ['Jarren Duran']），不可加註中文譯名")
+    summary: str = Field(description="完整繁體中文交易/簽約/續約摘要與背景說明，球員人名必須保留英文原文")
+    players_moved: list[str] = Field(description="異動球員與籌碼名單（僅填寫英文原名或標準籌碼如 Cash / PTBNL），不可加註中文音譯")
+    team_breakdown: list[TeamAssetBreakdown] = Field(default_factory=list, description="若為交易，拆解各隊獲得的資產清單；若為單隊簽約或資料未明確說明雙方資產則回傳空陣列 []")
+    official_status: str = Field(default="MLB 官方異動紀錄確認", description="官方確認狀態，維持 'MLB 官方異動紀錄確認'")
+    source_name: str = Field(default="MLB Stats API 官方交易公告", description="消息來源名稱")
+    source_url: str = Field(default="", description="官方來源連結，請原樣保留輸入的 source_url")
+    raw_description: str = Field(default="", description="MLB 官方英文公告原文，請原樣保留輸入的 description")
 
 class BatchResponse(BaseModel):
     trades: list[TradeItem]
@@ -109,6 +118,12 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
 
         tx_date = tx.get("date", end_date.strftime("%Y-%m-%d"))
         type_code = tx.get("typeCode", "")
+        tx_id = tx.get("id", "")
+        official_api_url = (
+            f"https://statsapi.mlb.com/api/v1/transactions?startDate={tx_date}&endDate={tx_date}"
+            if not tx_id
+            else f"https://www.mlb.com/transactions/{tx_date}"
+        )
 
         involved_teams = set()
         for key in ("team", "fromTeam", "toTeam"):
@@ -124,6 +139,7 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
                     "date": tx_date,
                     "known_teams": team_list,
                     "descriptions": [desc],
+                    "source_url": official_api_url,
                 }
             else:
                 grouped_trades[group_key]["descriptions"].append(desc)
@@ -132,6 +148,7 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
                 "date": tx_date,
                 "known_teams": team_list,
                 "description": desc,
+                "source_url": official_api_url,
             })
 
     combined: list[dict] = []
@@ -142,6 +159,7 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
             "date": g["date"],
             "known_teams": g["known_teams"],
             "description": merged_desc,
+            "source_url": g["source_url"],
         })
 
     for m in individual_moves:
@@ -150,6 +168,7 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
             "date": m["date"],
             "known_teams": m["known_teams"],
             "description": m["description"],
+            "source_url": m["source_url"],
         })
 
     combined.sort(key=lambda x: x["date"], reverse=True)
@@ -157,13 +176,14 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
 
 def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
     prompt = (
-        "請將以下 MLB 官方英文交易、自由球員簽約與續約自家球員紀錄，逐筆整理成台灣專業棒球媒體習慣的繁體中文快報。\n"
-        "【嚴格格式與用語規範】：\n"
-        "1. 輸入共有幾筆，就必須一對一輸出幾筆，每筆的 uid 必須原封不動保留！\n"
+        "請將以下 MLB 官方英文交易、自由球員簽約與續約自家球員紀錄，逐筆整理成台灣專業棒球媒體習慣的繁體中文戰報。\n"
+        "【嚴格資料正確性與格式規範】：\n"
+        "1. 輸入共有幾筆，就必須一對一輸出幾筆，每筆的 uid、source_url 與 raw_description 必須原封不動保留！\n"
         "2. category 必須嚴格從 ['交易', '自由球員簽約', '續約／留人', '讓渡／其他'] 四選一。\n"
-        "3. contract_info 填寫簡短重點標籤：若公告有提及合約年限或確切金額，請寫出（例如 '2年 $30M'、'1年大聯盟合約'）；若為交易請寫交換規模（例如 '3換1交易'、'球員換現金'）。嚴禁猜測或編造未確認的金額！\n"
-        "4. 【極重要】所有球員姓名在 headline、summary 與 players_moved 中，**一律必須保留英文原文**，嚴禁寫成中文音譯。\n"
-        "5. teams 欄位必須保留輸入的 known_teams，若描述中有提及另一支大聯盟球隊，請補齊該隊的標準台灣譯名（運動家不可加奧克蘭）。\n\n"
+        "3. 【嚴禁編造】contract_info 僅能根據官方 description 實際提到的年限或交易規模填寫（例如 '1年合約'、'2換1交易'）。若官方原文沒寫金額或年限，請留空字串 ''，絕對不可自行猜測或編造金額！\n"
+        "4. 若為交易（category == '交易'），請根據 description 拆解 team_breakdown（每支球隊各自獲得哪些球員或籌碼，例如 PTBNL 未來指定球員、Cash 現金）；若無法從原文明確判斷雙方獲得資產，或非交易類型，請回傳空陣列 []。\n"
+        "5. 【極重要】所有球員姓名在 headline、summary、players_moved 與 team_breakdown 中，一律必須保留英文原文，嚴禁音譯為中文。\n"
+        "6. teams 欄位必須保留輸入的 known_teams，若描述中有提及另一支大聯盟球隊，請補齊該隊的標準台灣譯名（運動家不可加奧克蘭）。\n\n"
         + json.dumps(batch, ensure_ascii=False)
     )
 
@@ -176,18 +196,19 @@ def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
                     response_schema=BatchResponse,
-                    temperature=0.2,
+                    temperature=0.1,
                 ),
             )
             parsed = json.loads(response.text)
             valid_names = set(MLB_TEAM_ID_MAP.values())
             valid_cats = {"交易", "自由球員簽約", "續約／留人", "讓渡／其他"}
-            known_map = {b["uid"]: set(b["known_teams"]) for b in batch}
+            raw_map = {b["uid"]: b for b in batch}
             results = []
 
             for item in parsed.get("trades", []):
                 uid = item.get("uid", "")
-                merged_teams = set(known_map.get(uid, set()))
+                orig = raw_map.get(uid, {})
+                merged_teams = set(orig.get("known_teams", []))
                 for t in item.get("teams", []):
                     clean_t = "運動家" if "運動家" in t else t.strip()
                     if clean_t in valid_names:
@@ -197,11 +218,23 @@ def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
                 if cat not in valid_cats:
                     cat = "讓渡／其他"
 
+                clean_breakdown = []
+                for bd in item.get("team_breakdown", []):
+                    t_name = "運動家" if "運動家" in bd.get("team", "") else bd.get("team", "").strip()
+                    assets = [clean_player_name(a) for a in bd.get("acquired", []) if a.strip()]
+                    if t_name in valid_names and assets:
+                        clean_breakdown.append(TeamAssetBreakdown(team=t_name, acquired=assets))
+
                 item["category"] = cat
                 item["teams"] = sorted(list(merged_teams))
                 item["headline"] = item.get("headline", "").replace("奧克蘭運動家", "運動家")
                 item["summary"] = item.get("summary", "").replace("奧克蘭運動家", "運動家")
                 item["players_moved"] = [clean_player_name(p) for p in item.get("players_moved", []) if p.strip()]
+                item["team_breakdown"] = [b.model_dump() for b in clean_breakdown]
+                item["official_status"] = "MLB 官方異動紀錄確認"
+                item["source_name"] = "MLB Stats API 官方交易公告"
+                item["source_url"] = orig.get("source_url", item.get("source_url", ""))
+                item["raw_description"] = orig.get("description", item.get("raw_description", ""))
                 results.append(TradeItem(**item))
             return results
         except Exception as e:
