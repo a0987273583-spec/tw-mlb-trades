@@ -26,10 +26,12 @@ MODELS = [
 class TradeItem(BaseModel):
     uid: str = Field(default="", description="系統識別指紋，請原樣保留")
     date: str = Field(description="交易或簽約日期 YYYY-MM-DD")
+    category: str = Field(description="異動類型，僅能從 ['交易', '自由球員簽約', '續約／留人', '讓渡／其他'] 四選一")
+    contract_info: str = Field(default="", description="合約年限與金額重點（例如 '3年 $90M'、'1年合約'、'多換一交易'），若無確切金額則寫年限或交易形式，不可編造數字")
     teams: list[str] = Field(description="涉及球隊標準繁體中文名稱")
-    headline: str = Field(description="台灣專業棒球媒體風格的繁體中文標題，球員人名必須使用官方英文原文（例如：紅襪重砲 Jarren Duran 轉戰教士）")
-    summary: str = Field(description="台灣球迷習慣的繁體中文交易/簽約/續約摘要與籌碼分析，約 80-120 字，所有球員人名必須保留英文原文，不可音譯為中文")
-    players_moved: list[str] = Field(description="異動球員名單，僅填寫官方英文原名（例如 ['Jarren Duran', 'Ryan Lynch']），不可加註中文譯名")
+    headline: str = Field(description="台灣專業棒球媒體風格的繁體中文標題，球員人名必須使用官方英文原文")
+    summary: str = Field(description="台灣球迷習慣的繁體中文交易/簽約/續約摘要與籌碼分析，約 80-120 字，所有球員人名必須保留英文原文")
+    players_moved: list[str] = Field(description="異動球員名單，僅填寫官方英文原名（例如 ['Jarren Duran']），不可加註中文譯名")
 
 class BatchResponse(BaseModel):
     trades: list[TradeItem]
@@ -42,9 +44,7 @@ def make_uid(date_str: str, text: str) -> str:
     return hashlib.md5(f"{date_str}:{text}".encode("utf-8")).hexdigest()[:12]
 
 def clean_player_name(name: str) -> str:
-    """移除括號內的中文音譯，僅保留純英文球員名稱"""
-    cleaned = re.sub(r"\s*[\(（][^\x00-\x7F]+[\)）]", "", name).strip()
-    return cleaned
+    return re.sub(r"\s*[\(（][^\x00-\x7F]+[\)）]", "", name).strip()
 
 def is_major_move(tx: dict) -> bool:
     type_code = tx.get("typeCode", "")
@@ -157,13 +157,13 @@ def fetch_all_mlb_moves(days: int = 90) -> list[dict]:
 
 def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
     prompt = (
-        "請將以下 MLB 官方英文交易、自由球員簽約與續約自家球員紀錄，逐筆整理成台灣專業棒球媒體（如運動視界、PTT Baseball 板）習慣的繁體中文快報。\n"
+        "請將以下 MLB 官方英文交易、自由球員簽約與續約自家球員紀錄，逐筆整理成台灣專業棒球媒體習慣的繁體中文快報。\n"
         "【嚴格格式與用語規範】：\n"
-        "1. 輸入共有幾筆，就必須一對一輸出幾筆，每筆的 uid 必須原封不動保留，絕對不可合併或遺漏！\n"
-        "2. 【極重要】所有球員姓名在 headline（標題）、summary（摘要）與 players_moved（異動名單）中，**一律必須保留英文原文**（例如寫「紅襪重砲 Jarren Duran 轉戰教士」，嚴禁寫成「杜蘭」或任何中文音譯）。players_moved 陣列也只能放純英文全名，不可加括號中文。\n"
-        "3. 若為續約自家球員（如 re-signed / extension / agreed to terms），請在標題清楚寫出「續約」或「簽回」。\n"
-        "4. teams 欄位必須保留輸入的 known_teams，若描述中有提及另一支大聯盟球隊，請補齊該隊的標準台灣譯名（例如：紐約洋基、洛杉磯道奇、運動家等）。\n"
-        "5. 標題與內文一律稱「運動家」，不可出現「奧克蘭運動家」。\n\n"
+        "1. 輸入共有幾筆，就必須一對一輸出幾筆，每筆的 uid 必須原封不動保留！\n"
+        "2. category 必須嚴格從 ['交易', '自由球員簽約', '續約／留人', '讓渡／其他'] 四選一。\n"
+        "3. contract_info 填寫簡短重點標籤：若公告有提及合約年限或確切金額，請寫出（例如 '2年 $30M'、'1年大聯盟合約'）；若為交易請寫交換規模（例如 '3換1交易'、'球員換現金'）。嚴禁猜測或編造未確認的金額！\n"
+        "4. 【極重要】所有球員姓名在 headline、summary 與 players_moved 中，**一律必須保留英文原文**，嚴禁寫成中文音譯。\n"
+        "5. teams 欄位必須保留輸入的 known_teams，若描述中有提及另一支大聯盟球隊，請補齊該隊的標準台灣譯名（運動家不可加奧克蘭）。\n\n"
         + json.dumps(batch, ensure_ascii=False)
     )
 
@@ -181,6 +181,7 @@ def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
             )
             parsed = json.loads(response.text)
             valid_names = set(MLB_TEAM_ID_MAP.values())
+            valid_cats = {"交易", "自由球員簽約", "續約／留人", "讓渡／其他"}
             known_map = {b["uid"]: set(b["known_teams"]) for b in batch}
             results = []
 
@@ -192,6 +193,11 @@ def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
                     if clean_t in valid_names:
                         merged_teams.add(clean_t)
 
+                cat = item.get("category", "自由球員簽約")
+                if cat not in valid_cats:
+                    cat = "讓渡／其他"
+
+                item["category"] = cat
                 item["teams"] = sorted(list(merged_teams))
                 item["headline"] = item.get("headline", "").replace("奧克蘭運動家", "運動家")
                 item["summary"] = item.get("summary", "").replace("奧克蘭運動家", "運動家")
