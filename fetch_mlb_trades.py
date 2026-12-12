@@ -33,7 +33,7 @@ def fetch_recent_mlb_trades(days: int = 7) -> list[dict]:
     seen = set()
     trades = []
     for tx in data.get("transactions", []):
-        if tx.get("typeCode") == "TR":
+        if tx.get("typeCode") in ("TR", "FA"):
             desc = tx.get("description", "").strip()
             if desc and desc not in seen:
                 seen.add(desc)
@@ -70,7 +70,7 @@ def translate_and_structure(raw_trades: list[dict]) -> TradeReport:
     return TradeReport(**parsed)
 
 if __name__ == "__main__":
-    raw_data = fetch_recent_mlb_trades(days=7)
+    raw_data = fetch_recent_mlb_trades(days=30)
     report = translate_and_structure(raw_data)
     os.makedirs("data", exist_ok=True)
     with open("data/mlb_trades.json", "w", encoding="utf-8") as f:
