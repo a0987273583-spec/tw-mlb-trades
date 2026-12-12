@@ -2,25 +2,130 @@
   "updated_at": "2026-12-12",
   "trades": [
     {
+      "id": 1,
       "date": "2026-12-09",
       "teams": [
         "休士頓太空人",
         "克里夫蘭守護者"
       ],
-      "headline": "太空人與守護者完成球員交易，小聯盟右投克諾爾轉戰克里夫蘭",
-      "summary": "休士頓太空人將右投Michael Knorr交易至克里夫蘭守護者，換取未來指定球員與國際球員簽約金額度，為雙方陣容深度與農場資產作進一步的靈活調配。",
+      "headline": "太空人與守護者達成交易，換取未來考量與國際簽約金",
+      "summary": "休士頓太空人將右投手 Michael Knorr 交易至克里夫蘭守護者，換取未來考量（Future Considerations）以及國際球員簽約金籌碼，雙方藉此調整各自的農場深度與國際簽約額度。",
       "players_moved": [
-        "Michael Knorr (麥可·克諾爾)"
+        "Michael Knorr (麥可·諾爾)"
       ]
     },
     {
+      "id": 2,
+      "date": "2026-12-08",
+      "teams": [],
+      "headline": "奧夫雷岡雅基人隊與埃莫西約橘子 growers 進行二換一球員交易",
+      "summary": "奧夫雷岡雅基人隊將二壘手 Luis Urías 交易給埃莫西約橘子人隊，換得右投手 Angel Hernandez 以及游擊手 Reivaj Garcia，透過此交易補強陣容戰力。",
+      "players_moved": [
+        "Luis Urías (路易斯·烏里亞斯)",
+        "Angel Hernandez (安傑爾·赫南德茲)",
+        "Reivaj Garcia (雷瓦吉·賈西亞)"
+      ]
+    },
+    {
+      "id": 3,
+      "date": "2026-12-07",
+      "teams": [],
+      "headline": "麥加倫航海家與安索阿特吉加勒比人驚傳交易，球星艾西亞轉隊",
+      "summary": "麥加倫航海家隊將二壘手 Diego Velasquez 與右投手 Angel Perez 送往安索阿特吉加勒比人，換取經驗豐富的游擊手 Orlando Arcia，為球隊中線注入強大火力與經驗。",
+      "players_moved": [
+        "Diego Velasquez (迪亞哥·維拉斯奎茲)",
+        "Angel Perez (安傑爾·培瑞茲)",
+        "Orlando Arcia (奧蘭多·艾西亞)"
+      ]
+    },
+    {
+      "id": 4,
+      "date": "2026-12-05",
+      "teams": [],
+      "headline": "安索阿特吉加勒比人與拉臘紅雀完成投手互換交易",
+      "summary": "安索阿特吉加勒比人將左投手 Liarvis Breto 送至拉臘紅雀，換取右投手 Edgar Navarro，雙方透過對等位置的投手交易來補強各自牛棚戰力。",
+      "players_moved": [
+        "Liarvis Breto (里亞維斯·布雷托)",
+        "Edgar Navarro (埃德加·納瓦洛)"
+      ]
+    },
+    {
+      "id": 5,
+      "date": "2026-12-01",
+      "teams": [
+        "科羅拉多落磯",
+        "芝加哥白襪"
+      ],
+      "headline": "落磯與白襪各取所需，左投 Brewer 與外野手西田陸玖互換東家",
+      "summary": "科羅拉多落磯將左投手 Garrett Brewer 交易至芝加哥白襪，換得外野手西田陸玖（Rikuu Nishida），雙方藉由小聯盟潛力股的互換來充實不同類型的農場戰力。",
+      "players_moved": [
+        "Garrett Brewer (蓋瑞特·布魯爾)",
+        "Rikuu Nishida (西田陸玖)"
+      ]
+    },
+    {
+      "id": 6,
+      "date": "2026-12-01",
+      "teams": [
+        "匹茲堡海盜",
+        "堪薩斯市皇家"
+      ],
+      "headline": "海盜與皇家達成小聯盟內野手與牛棚投手的交易",
+      "summary": "匹茲堡海盜將游擊手 Jack Brannigan 交易至堪薩斯市皇家，換取右投手 Nolan Hoffman，為球隊的內野深度與牛棚右投戰力進行盤整。",
+      "players_moved": [
+        "Jack Brannigan (傑克·布蘭尼根)",
+        "Nolan Hoffman (諾蘭·霍夫曼)"
+      ]
+    },
+    {
+      "id": 7,
+      "date": "2026-12-01",
+      "teams": [
+        "休士頓太空人",
+        "科羅拉多落磯"
+      ],
+      "headline": "落磯與太空人完成右投手對換，Criswell 與 Weber 互換球衣",
+      "summary": "科羅拉多落磯將右投手 Jeff Criswell 送往休士頓太空人，換取另一位右投手 Charlie Weber，雙方透過農場投手的對換尋求未來的開發可能。",
+      "players_moved": [
+        "Jeff Criswell (傑夫·克里斯威爾)",
+        "Charlie Weber (查理·韋伯)"
+      ]
+    },
+    {
+      "id": 8,
+      "date": "2026-12-01",
+      "teams": [],
+      "headline": "卡拉卡斯獅子與阿拉瓜老虎進行三名球員的重磅交易",
+      "summary": "卡拉卡斯獅子隊將三壘手 José Rondon 以及一壘手 Aldrem Corredor 交易至阿拉瓜老虎隊，換得左投手 Franklin Gómez，補強球隊的左投戰力。",
+      "players_moved": [
+        "José Rondon (荷西·朗登)",
+        "Aldrem Corredor (奧德倫·柯瑞德爾)",
+        "Franklin Gómez (富蘭克林·戈梅茲)"
+      ]
+    },
+    {
+      "id": 9,
+      "date": "2026-12-01",
+      "teams": [
+        "多倫多藍鳥",
+        "舊金山巨人"
+      ],
+      "headline": "巨人與藍鳥投手互換，Seymour 與 Cellucci 轉換環境",
+      "summary": "舊金山巨人將右投手 Carson Seymour 交易至多倫多藍鳥，換取左投手 Brendan Cellucci，雙方透過牛棚投手的互換來尋求突破與轉機。",
+      "players_moved": [
+        "Carson Seymour (卡森·西摩)",
+        "Brendan Cellucci (布蘭登·切盧奇)"
+      ]
+    },
+    {
+      "id": 10,
       "date": "2026-12-01",
       "teams": [
         "波士頓紅襪",
         "聖地牙哥教士"
       ],
-      "headline": "紅襪重砲杜蘭轉戰教士！三換一交易補強投手與外野深度",
-      "summary": "波士頓紅襪與聖地牙哥教士達成重磅交易，將外野手Jarren Duran送往教士，換取Ryan Lynch、Kannon Kemp與Alex Conover等年輕投手與外野戰力，為球隊農場注入新血。",
+      "headline": "紅襪送出外野手杜蘭，從教士換回三位年輕投手與外野手",
+      "summary": "波士頓紅襪將外野手 Jarren Duran 交易至聖地牙哥教士，換得右投手 Ryan Lynch、右投手 Kannon Kemp 以及外野手 Alex Conover，充實球隊的年輕潛力資產。",
       "players_moved": [
         "Jarren Duran (賈倫·杜蘭)",
         "Ryan Lynch (萊恩·林奇)",
@@ -29,40 +134,104 @@
       ]
     },
     {
+      "id": 11,
+      "date": "2026-12-01",
+      "teams": [],
+      "headline": "馬亞格斯印地安人與聖胡安螃蟹人完成四人交易",
+      "summary": "馬亞格斯印地安人將左投手 Luis Leroy Cruz 與右投手 Bryant Salgado 送往聖胡安螃蟹人，換得游擊手 Jeremy Arocho 與捕手 Roy Morales，進行投打陣容的深度調整。",
+      "players_moved": [
+        "Luis Leroy Cruz (路易斯·勒eroy·克魯茲)",
+        "Bryant Salgado (布萊恩特·薩爾加多)",
+        "Jeremy Arocho (傑瑞米·阿羅喬)",
+        "Roy Morales (羅伊·莫拉雷斯)"
+      ]
+    },
+    {
+      "id": 12,
+      "date": "2026-12-01",
+      "teams": [],
+      "headline": "聖胡安參議員將左投 Duprey 交易至龐賽獅子",
+      "summary": "聖胡安參議員隊將左投手 Sidney Duprey 交易至龐賽獅子隊，為球隊陣容名單進行季中調整與補強。",
+      "players_moved": [
+        "Sidney Duprey (席德尼·杜普雷)"
+      ]
+    },
+    {
+      "id": 13,
+      "date": "2026-12-01",
+      "teams": [
+        "休士頓太空人",
+        "密爾瓦基釀酒人"
+      ],
+      "headline": "釀酒人與太空人達成交易，Stallings 與 De Leon 互換",
+      "summary": "密爾瓦基釀酒人將右投手 Garrett Stallings 交易至休士頓太空人，換得捕手 Luis De Leon，補強捕手位置的農場深度。",
+      "players_moved": [
+        "Garrett Stallings (蓋瑞特·斯塔林斯)",
+        "Luis De Leon (路易斯·德萊昂)"
+      ]
+    },
+    {
+      "id": 14,
       "date": "2026-11-30",
       "teams": [
         "紐約洋基",
         "西雅圖水手"
       ],
-      "headline": "洋基水手各取所需！內野手卡巴雷羅轉投西雅圖",
-      "summary": "紐約洋基將內野手José Caballero交易至西雅圖水手，換取Michael Rucker與Nathan Taylor兩位右投手，雙方透過此次交易互補牛棚深度與內野替補戰力。",
+      "headline": "洋基送出內野手卡巴雷羅，向水手換取雙右投手",
+      "summary": "紐約洋基將游擊手 José Caballero 交易至西雅圖水手，換取右投手 Michael Rucker 與右投手 Nathan Taylor，藉此強化球隊的投手農場深度。",
       "players_moved": [
         "José Caballero (荷西·卡巴雷羅)",
         "Michael Rucker (麥可·拉克爾)",
-        "Nathan Taylor (內森·泰勒)"
+        "Nathan Taylor (納森·泰勒)"
       ]
     },
     {
+      "id": 15,
       "date": "2026-11-27",
       "teams": [
-        "匹茲堡海盜",
-        "亞利桑那響尾蛇"
+        "亞利桑那響尾蛇",
+        "匹茲堡海盜"
       ],
-      "headline": "海盜響尾蛇陣容調整，捕手戴維斯與一壘手塔瓦互換東家",
-      "summary": "匹茲堡海盜與亞利桑那響尾蛇進行球員交易，由捕手Henry Davis與一壘手Tim Tawa互換，雙方希望藉由位置互補來活化各自的打線與守備深度。",
+      "headline": "海盜與響尾蛇達成交易，捕手戴維斯轉戰亞利桑那",
+      "summary": "匹茲堡海盜將捕手 Henry Davis 交易至亞利桑那響尾蛇，換得一壘手 Tim Tawa，雙方透過位置互補來調整各自的打線與守備配置。",
       "players_moved": [
         "Henry Davis (亨利·戴維斯)",
         "Tim Tawa (提姆·塔瓦)"
       ]
     },
     {
+      "id": 16,
+      "date": "2026-11-26",
+      "teams": [],
+      "headline": "馬薩特蘭鹿群與瓜薩韋棉花農進行投手交易",
+      "summary": "馬薩特蘭鹿群隊將右投手 Gerardo Gutierrez 交易給瓜薩韋棉花農隊，透過球員流動補強球隊戰力。",
+      "players_moved": [
+        "Gerardo Gutierrez (赫拉多·古提葉雷斯)"
+      ]
+    },
+    {
+      "id": 17,
+      "date": "2026-11-20",
+      "teams": [
+        "亞利桑那響尾蛇",
+        "波士頓紅襪"
+      ],
+      "headline": "響尾蛇送出左投 Dotson 與未來考量，向紅襪換回右投奧維多",
+      "summary": "亞利桑那響尾蛇將左投手 Luke Dotson 以及未來考量（Future Considerations）送往波士頓紅襪，換得右投手 Johan Oviedo，強化牛棚與先發右投戰力。",
+      "players_moved": [
+        "Luke Dotson (路克·道森)",
+        "Johan Oviedo (約翰·奧維多)"
+      ]
+    },
+    {
+      "id": 18,
       "date": "2026-11-20",
       "teams": [
         "明尼蘇達雙城",
         "洛杉磯道奇"
       ],
-      "headline": "雙城道奇驚人交易！重砲路易斯改披道奇戰袍",
-      "summary": "明尼蘇達雙城將強打一壘手Royce Lewis交易至洛杉磯道奇，換取右投Bobby Miller與捕手Francisco Espinoza，道奇再度透過交易補強即戰力強打。",
+      "headline": "道奇與雙城重磅交易！路易斯轉戰洛杉磯，米勒改披雙城球衣",
+      "summary": "明尼蘇達雙城將一壘手 Royce Lewis 交易至洛杉磯道奇，換取右投手 Bobby Miller 以及捕手 Francisco Espinoza，這筆交易為雙方陣容帶來高度關注的球星與潛力股變動。",
       "players_moved": [
         "Royce Lewis (羅伊斯·路易斯)",
         "Bobby Miller (鮑比·米勒)",
@@ -70,20 +239,351 @@
       ]
     },
     {
+      "id": 19,
+      "date": "2026-11-20",
+      "teams": [
+        "芝加哥小熊",
+        "華盛頓國民"
+      ],
+      "headline": "國民與小熊完成現金交易，右投 Roxby 轉戰小熊",
+      "summary": "華盛頓國民將右投手 Braxton Roxby 交易至芝加哥小熊，換取現金補償，小熊藉此添購右投手農場戰力。",
+      "players_moved": [
+        "Braxton Roxby (布拉克克斯頓·洛克斯比)"
+      ]
+    },
+    {
+      "id": 20,
+      "date": "2026-11-20",
+      "teams": [
+        "坦帕灣光芒",
+        "舊金山巨人"
+      ],
+      "headline": "巨人與光芒內野與投手互換，Koss 轉投光芒懷抱",
+      "summary": "舊金山巨人將游擊手 Christian Koss 交易至坦帕灣光芒，換取右投手 Cole Stokes，雙方透過小聯盟潛力股的互換來強化各自系統。",
+      "players_moved": [
+        "Christian Koss (克里斯蒂安·柯斯)",
+        "Cole Stokes (科爾·斯托克斯)"
+      ]
+    },
+    {
+      "id": 21,
+      "date": "2026-11-20",
+      "teams": [
+        "多倫多藍鳥",
+        "科羅拉多落磯"
+      ],
+      "headline": "藍鳥與落磯完成現金交易，右投 Lee 加盟落磯",
+      "summary": "多倫多藍鳥將右投手 Chase Lee 交易至科羅拉多落磯，換取現金補償，落磯藉此增添牛棚投手深度。",
+      "players_moved": [
+        "Chase Lee (蔡斯·李)"
+      ]
+    },
+    {
+      "id": 22,
+      "date": "2026-11-20",
+      "teams": [
+        "芝加哥白襪",
+        "費城費城人"
+      ],
+      "headline": "白襪與費城人右投手互換，Leasure 轉戰費城",
+      "summary": "芝加哥白襪將右投手 Jordan Leasure 交易至費城費城人，換取右投手 Christian Coppola，雙方以年輕右投手進行對等交易。",
+      "players_moved": [
+        "Jordan Leasure (喬丹·勒瑟)",
+        "Christian Coppola (克里斯蒂安·科波拉)"
+      ]
+    },
+    {
+      "id": 23,
+      "date": "2026-11-19",
+      "teams": [
+        "科羅拉多落磯",
+        "芝加哥白襪"
+      ],
+      "headline": "白襪與落磯達成雙對雙交易，Castillo 與 Martin 聯袂轉戰落磯",
+      "summary": "芝加哥白襪將右投手 Luis Castillo 與右投手 Davis Martin 送往科羅拉多落磯，換得左投手 Sean Sullivan 以及捕手 Douglas Veliz，進行大規模的投打潛力調整。",
+      "players_moved": [
+        "Luis Castillo (路易斯·卡斯提歐)",
+        "Davis Martin (戴維斯·馬丁)",
+        "Sean Sullivan (西恩·蘇利文)",
+        "Douglas Veliz (道格拉斯·維利茲)"
+      ]
+    },
+    {
+      "id": 24,
       "date": "2026-11-18",
       "teams": [
-        "西雅圖水手",
-        "堪薩斯市皇家"
+        "坦帕灣光芒",
+        "波士頓紅襪"
       ],
-      "headline": "水手皇家大物級交易！多人陣容互換震撼美聯",
-      "summary": "西雅圖水手與堪薩斯市皇家達成大型交易，水手送出Bryce Miller等主力投手，向皇家換取Maikel Garcia及牛棚好手，雙方皆以升級現有戰力為主要目標。",
+      "headline": "光芒送出捕手 Fortes，向紅襪換取右投手 Roa",
+      "summary": "坦帕灣光芒將捕手 Nick Fortes 交易至波士頓紅襪，換得右投手 Angel Roa，為紅襪捕手戰力帶來即戰力補強。",
+      "players_moved": [
+        "Nick Fortes (尼克·佛特斯)",
+        "Angel Roa (安傑爾·羅亞)"
+      ]
+    },
+    {
+      "id": 25,
+      "date": "2026-11-18",
+      "teams": [
+        "底特律老虎",
+        "洛杉磯天使"
+      ],
+      "headline": "老虎與天使完成現金交易，內野手 Jung 轉戰天使",
+      "summary": "底特律老虎將三壘手 Jace Jung 交易至洛杉磯天使，換取現金補償，天使獲得備受期待的內野新星。",
+      "players_moved": [
+        "Jace Jung (傑斯·容格)"
+      ]
+    },
+    {
+      "id": 26,
+      "date": "2026-11-18",
+      "teams": [
+        "堪薩斯市皇家",
+        "西雅圖水手"
+      ],
+      "headline": "水手與皇家三對三重磅交易，明星三壘手賈西亞轉戰西雅圖",
+      "summary": "西雅圖水手將右投手 Bryce Miller、右投手 Logan Evans 以及左投手 José A. Ferrer 送往堪薩斯市皇家，換得三壘手 Maikel Garcia、右投手 L.P. Langevin 與右投手 James McArthur，雙方進行了一場相當引人注目的戰力大對換。",
       "players_moved": [
         "Bryce Miller (布萊斯·米勒)",
         "Logan Evans (洛根·伊凡斯)",
-        "José A. Ferrer (荷西·費雷爾)",
+        "José A. Ferrer (荷西·A·費雷爾)",
         "Maikel Garcia (麥凱爾·賈西亞)",
-        "L.P. Langevin (L.P. 朗格文)",
-        "James McArthur (詹姆斯·麥克阿瑟)"
+        "L.P. Langevin (L.P·朗之萬)",
+        "James McArthur (詹姆斯·麥克亞瑟)"
+      ]
+    },
+    {
+      "id": 27,
+      "date": "2026-11-17",
+      "teams": [
+        "巴爾的摩金鶯",
+        "運動家"
+      ],
+      "headline": "金鶯與運動家投手互換，Rivera 與 Romeo 互換東家",
+      "summary": "巴爾的摩金鶯將右投手 Yaqui Rivera 交易至運動家，換取右投手 Josiah Romeo，兩隊藉此調整年輕牛棚投手的佈局。",
+      "players_moved": [
+        "Yaqui Rivera (亞基·里維拉)",
+        "Josiah Romeo (約西亞·羅密歐)"
+      ]
+    },
+    {
+      "id": 28,
+      "date": "2026-11-17",
+      "teams": [],
+      "headline": "李西老虎與東方公牛完成雙右投手交易",
+      "summary": "李西老虎隊將右投手 Cam Robinson 與右投手 Misael Tamarez 交易至東方公牛隊，透過投手陣容的異動來尋求戰力整合。",
+      "players_moved": [
+        "Cam Robinson (卡姆·魯賓森)",
+        "Misael Tamarez (米薩埃爾·塔馬雷斯)"
+      ]
+    },
+    {
+      "id": 29,
+      "date": "2026-11-17",
+      "teams": [
+        "波士頓紅襪",
+        "運動家"
+      ],
+      "headline": "紅襪與運動家左投換右投，Burgos 與 Huggins 互換球衣",
+      "summary": "波士頓紅襪將左投手 Raymond Burgos 交易至運動家，換得右投手 Kenya Huggins，雙方各取所需補強不同慣用手的投手戰力。",
+      "players_moved": [
+        "Raymond Burgos (雷蒙德·布爾戈斯)",
+        "Kenya Huggins (肯亞·哈金斯)"
+      ]
+    },
+    {
+      "id": 30,
+      "date": "2026-11-17",
+      "teams": [
+        "堪薩斯市皇家",
+        "波士頓紅襪"
+      ],
+      "headline": "紅襪與皇家小聯盟選手互換，Bastardo 與 Pineda 互換",
+      "summary": "波士頓紅襪將右投手 Angel Bastardo 交易至堪薩斯市皇家，換得游擊手 Jack Pineda，雙方透過小聯盟農場資產的互換來厚實板凳深度。",
+      "players_moved": [
+        "Angel Bastardo (安傑爾·巴斯塔多)",
+        "Jack Pineda (傑克·皮內達)"
+      ]
+    },
+    {
+      "id": 31,
+      "date": "2026-11-16",
+      "teams": [],
+      "headline": "多明尼加冬季聯盟交易！西巴斯鷹隊送出右投羅德里·穆尼奧斯",
+      "summary": "多明尼加冬季聯盟傳出球員異動，西巴斯鷹隊（Aguilas Cibaenas）將右投 Roddery Muñoz 交易至埃斯科吉多獅子隊（Leones del Escogido），為球隊陣容進行補強調整。",
+      "players_moved": [
+        "Roddery Muñoz (羅德里·穆尼奧斯)"
+      ]
+    },
+    {
+      "id": 32,
+      "date": "2026-11-15",
+      "teams": [
+        "密爾瓦基釀酒人",
+        "舊金山巨人"
+      ],
+      "headline": "巨人與釀酒人達成交易！牛棚右投萊恩·沃克轉戰密爾瓦基",
+      "summary": "舊金山巨人與密爾瓦基釀酒人完成交易，巨人隊送出表現不俗的牛棚右投 Ryan Walker，向釀酒人換取兩位右投手 Blake Holub 與 Gavin Perry，為雙方投手戰力進行重新配置。",
+      "players_moved": [
+        "Ryan Walker (萊恩·沃克)",
+        "Blake Holub",
+        "Gavin Perry"
+      ]
+    },
+    {
+      "id": 33,
+      "date": "2026-11-14",
+      "teams": [
+        "德州遊騎兵",
+        "紐約大都會"
+      ],
+      "headline": "大都會與遊騎兵完成人員異動！右投胡安·阿爾諾轉投德州",
+      "summary": "紐約大都會與德州遊騎兵達成協議，將右投手 Juan Arnaud 交易至遊騎兵隊，期望透過此次陣容微調，為小聯盟或牛棚深度注入新血與潛力。",
+      "players_moved": [
+        "Juan Arnaud (胡安·阿爾諾)"
+      ]
+    },
+    {
+      "id": 34,
+      "date": "2026-11-13",
+      "teams": [],
+      "headline": "波多黎各職棒冬季聯盟交易！馬亞圭斯印地安人換來游擊手",
+      "summary": "波多黎各冬季聯盟傳出球員互換消息，馬亞圭斯印地安人隊（Indios de Mayaguez）送出外野手 Danny Ortiz，向卡瓜斯克里奧人隊（Criollos de Caguas）換取游擊手 Edison Mora。",
+      "players_moved": [
+        "Danny Ortiz (丹尼·歐提茲)",
+        "Edison Mora (艾迪森·莫拉)"
+      ]
+    },
+    {
+      "id": 35,
+      "date": "2026-11-06",
+      "teams": [
+        "舊金山巨人",
+        "華盛頓國民"
+      ],
+      "headline": "國民、巨人跨聯盟小交易！左投雷弗·聖馬丁轉戰華盛頓",
+      "summary": "華盛頓國民與舊金山巨人進行投手互換交易，國民隊送出右投 Robert Cranz，向巨人隊換取左投 Reiver Sanmartin，雙方藉此補強各自系統中的投手深度。",
+      "players_moved": [
+        "Robert Cranz",
+        "Reiver Sanmartin (雷弗·聖馬丁)"
+      ]
+    },
+    {
+      "id": 36,
+      "date": "2026-11-05",
+      "teams": [],
+      "headline": "墨西哥太平洋聯盟交易！哈利斯科查羅斯隊補強左投戰力",
+      "summary": "墨西哥太平洋聯盟傳出球員異動，哈利斯科查羅斯隊（Charros de Jalisco）送出左投手 Alemao Hernandez，向納亞里特美洲豹隊（Jaguares de Nayarit）換取左投 Omar Sainz。",
+      "players_moved": [
+        "Alemao Hernandez (阿萊馬奧·埃爾南德斯)",
+        "Omar Sainz (奧馬爾·塞恩斯)"
+      ]
+    },
+    {
+      "id": 37,
+      "date": "2026-11-03",
+      "teams": [
+        "波士頓紅襪",
+        "聖路易紅雀"
+      ],
+      "headline": "紅襪、紅雀完成投手互換！左投愛德華多·里維拉轉戰聖路易",
+      "summary": "波士頓紅襪與聖路易紅雀達成協議，紅襪隊將左投 Eduardo Rivera 交易至紅雀隊，而紅雀則送出右投 Juan García，是一筆農場投手之間的對等交流。",
+      "players_moved": [
+        "Eduardo Rivera (愛德華多·里維拉)",
+        "Juan García (胡安·加西亞)"
+      ]
+    },
+    {
+      "id": 38,
+      "date": "2026-11-02",
+      "teams": [],
+      "headline": "多明尼加冬季聯盟交易！艾斯科吉多獅子隊送出右投多明戈·阿塞韋多",
+      "summary": "多明尼加冬季聯盟再度有球員轉隊，艾斯科吉多獅子隊（Leones del Escogido）將具備大聯盟經驗的右投 Domingo Acevedo 交易至東方公牛隊（Toros del Este）。",
+      "players_moved": [
+        "Domingo Acevedo (多明戈·阿塞韋多)"
+      ]
+    },
+    {
+      "id": 39,
+      "date": "2026-11-02",
+      "teams": [
+        "休士頓太空人",
+        "坦帕灣光芒"
+      ],
+      "headline": "光芒、太空人達成現金交易！右投埃文·雷弗特轉戰休士頓",
+      "summary": "坦帕灣光芒與休士頓太空人完成球員異動，光芒隊將右投手 Evan Reifert 交易至太空人隊，換取現金補償，太空人藉此增添牛棚農場深度。",
+      "players_moved": [
+        "Evan Reifert (埃文·雷弗特)"
+      ]
+    },
+    {
+      "id": 40,
+      "date": "2026-11-02",
+      "teams": [
+        "舊金山巨人",
+        "華盛頓國民"
+      ],
+      "headline": "巨人、國民二度進行交易！內野手納特·弗曼轉投華盛頓",
+      "summary": "舊金山巨人與華盛頓國民再度完成人員交流，巨人隊將二壘手 Nate Furman 送往國民，換取左投手 Tony Neubeck，持續優化球隊的年輕戰力結構。",
+      "players_moved": [
+        "Nate Furman (納特·弗曼)",
+        "Tony Neubeck (托尼·紐貝克)"
+      ]
+    },
+    {
+      "id": 41,
+      "date": "2026-10-29",
+      "teams": [
+        "底特律老虎",
+        "波士頓紅襪"
+      ],
+      "headline": "重磅台將異動！鄭宗哲遭紅襪交易至底特律老虎隊",
+      "summary": "波士頓紅襪與底特律老虎達成現金交易協議，紅襪將台灣好手內野手鄭宗哲（Tsung-Che Cheng）交易至老虎隊。新球季鄭宗哲將披上老虎戰袍，尋求更多發揮空間與突破機會。",
+      "players_moved": [
+        "Tsung-Che Cheng (鄭宗哲)"
+      ]
+    },
+    {
+      "id": 42,
+      "date": "2026-10-29",
+      "teams": [
+        "波士頓紅襪",
+        "運動家"
+      ],
+      "headline": "紅襪與運動家完成交易！外野手奈特·伊頓轉戰波士頓",
+      "summary": "波士頓紅襪與運動家隊進行球員互換，運動家將右投 Jareth Rayo 送到紅襪，而紅襪則將外野手 Nate Eaton 交易至運動家，為雙方陣容注入不同屬性的戰力。",
+      "players_moved": [
+        "Jareth Rayo (賈雷斯·雷約)",
+        "Nate Eaton (奈特·伊頓)"
+      ]
+    },
+    {
+      "id": 43,
+      "date": "2026-10-27",
+      "teams": [],
+      "headline": "委內瑞拉冬季聯盟大型交易！祖利亞鷹隊與拉瓜伊拉鯊魚隊互換多人",
+      "summary": "委內瑞拉冬季聯盟傳出大型交易，祖利亞鷹隊（Aguilas del Zulia）送出右投 Jorgan Cavanerio 與 Pedro Rodriguez，向拉瓜伊拉鯊魚隊換取 Anthony Escobar、Pedro Garcia 與 Nelvis Ochoa 等三名右投。",
+      "players_moved": [
+        "Jorgan Cavanerio (豪根·卡瓦內里奧)",
+        "Pedro Rodriguez (佩卓·羅德里格斯)",
+        "Anthony Escobar (安東尼·艾斯科巴)",
+        "Pedro Garcia (佩卓·賈西亞)",
+        "Nelvis Ochoa (內爾維斯·奧霍亞)"
+      ]
+    },
+    {
+      "id": 44,
+      "date": "2026-10-01",
+      "teams": [
+        "亞利桑那響尾蛇",
+        "聖路易紅雀"
+      ],
+      "headline": "努巴爾交易案後續底定！響尾蛇右投布萊恩·柯利正式轉戰紅雀",
+      "summary": "聖路易紅雀與亞利桑那響尾蛇敲定先前涉及 Lars Nootbaar 交易案的指定球員後續（Player to be named later），響尾蛇右投手 Brian Curley 正式轉戰紅雀球團。",
+      "players_moved": [
+        "Brian Curley (布萊恩·柯利)",
+        "Lars Nootbaar (拉爾斯·努巴爾)"
       ]
     }
   ]
