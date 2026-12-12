@@ -17,11 +17,10 @@ MLB_TEAM_ID_MAP = {
     119: "洛杉磯道奇", 135: "聖地牙哥教士", 109: "亞利桑那響尾蛇", 137: "舊金山巨人", 115: "科羅拉多落磯",
 }
 
-# 多模型備援清單：主模型 503 塞車時自動切換至備援模型，確保 100% 順利完成
-FALLBACK_MODELS = [
+# 僅使用目前線上有效的 Gemini 3.5 系列模型
+MODELS = [
     "gemini-3.5-flash-lite",
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite",
+    "gemini-3.5-flash",
 ]
 
 class TradeItem(BaseModel):
@@ -163,7 +162,7 @@ def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
     )
 
     for attempt in range(1, 7):
-        model_name = FALLBACK_MODELS[(attempt - 1) % len(FALLBACK_MODELS)]
+        model_name = MODELS[(attempt - 1) % len(MODELS)]
         try:
             response = client.models.generate_content(
                 model=model_name,
@@ -195,9 +194,10 @@ def translate_batch(client: genai.Client, batch: list[dict]) -> list[TradeItem]:
         except Exception as e:
             err_msg = str(e)
             if ("503" in err_msg or "429" in err_msg or "UNAVAILABLE" in err_msg) and attempt < 6:
-                next_model = FALLBACK_MODELS[attempt % len(FALLBACK_MODELS)]
-                print(f"[{model_name}] 目前高負載，等待 8 秒後自動切換至 [{next_model}] 重試 (第 {attempt + 1} 次)...")
-                time.sleep(8)
+                wait_sec = attempt * 10
+                next_model = MODELS[attempt % len(MODELS)]
+                print(f"[{model_name}] 尖峰忙碌中，等待 {wait_sec} 秒後切換至 [{next_model}] 重試 (第 {attempt + 1} 次)...")
+                time.sleep(wait_sec)
             else:
                 raise
     return []
@@ -236,13 +236,12 @@ def update_trades_database(days: int = 90):
 
     if new_raw:
         client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-        batch_size = 25
+        batch_size = 15
         for i in range(0, len(new_raw), batch_size):
             batch = new_raw[i : i + batch_size]
             print(f"正在翻譯第 {i + 1} ~ {i + len(batch)} 筆新紀錄...")
             translated = translate_batch(client, batch)
             existing_items.extend(translated)
-            # 每完成一批立即寫入檔案，確保進度隨時保存
             save_progress(file_path, today_str, existing_items)
             if i + batch_size < len(new_raw):
                 time.sleep(2)
