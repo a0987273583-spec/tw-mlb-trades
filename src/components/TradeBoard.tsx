@@ -38,6 +38,10 @@ function normalizeTeamName(name: string): string {
   return name.includes("運動家") ? "運動家" : name.trim();
 }
 
+function formatEnglishPlayer(name: string): string {
+  return name.replace(/\s*[\(（][^\x00-\x7F]+[\)）]/g, "").trim();
+}
+
 export default function TradeBoard({ report }: { report: TradeReport }) {
   const [selectedTeam, setSelectedTeam] = useState<string>("全部球隊");
   const [searchQuery, setSearchQuery] = useState<string>("");
@@ -46,17 +50,19 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
   const [endDate, setEndDate] = useState<string>("");
   const [showAllTeams, setShowAllTeams] = useState<boolean>(true);
 
-  // 標準化資料中的「運動家」名稱
   const normalizedTrades = useMemo(() => {
-    return report.trades.map((trade) => ({
-      ...trade,
-      teams: trade.teams?.map(normalizeTeamName) || [],
-      headline: trade.headline.replaceAll("奧克蘭運動家", "運動家"),
-      summary: trade.summary.replaceAll("奧克蘭運動家", "運動家"),
-    }));
+    return report.trades.map((trade) => {
+      const cleanPlayers = (trade.players_moved || []).map(formatEnglishPlayer);
+      return {
+        ...trade,
+        teams: trade.teams?.map(normalizeTeamName) || [],
+        headline: trade.headline.replaceAll("奧克蘭運動家", "運動家"),
+        summary: trade.summary.replaceAll("奧克蘭運動家", "運動家"),
+        players_moved: cleanPlayers,
+      };
+    });
   }, [report.trades]);
 
-  // 計算每支球隊目前在資料中有幾筆異動
   const teamCounts = useMemo(() => {
     const counts: Record<string, number> = {};
     normalizedTrades.forEach((t) => {
@@ -67,7 +73,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
     return counts;
   }, [normalizedTrades]);
 
-  // 快速選擇天數按鈕處理
   const handlePresetChange = (preset: string) => {
     setDatePreset(preset);
     if (preset === "all") {
@@ -86,7 +91,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
     setEndDate(baseDate.toISOString().split("T")[0]);
   };
 
-  // 綜合過濾：日期範圍 + 球隊 + 關鍵字
   const filteredTrades = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
     return normalizedTrades.filter((trade) => {
@@ -101,7 +105,7 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
         trade.headline.toLowerCase().includes(query) ||
         trade.summary.toLowerCase().includes(query) ||
         trade.teams.some((t) => t.toLowerCase().includes(query)) ||
-        trade.players_moved?.some((p) => p.toLowerCase().includes(query));
+        trade.players_moved.some((p) => p.toLowerCase().includes(query));
 
       return matchTeam && matchStart && matchEnd && matchQuery;
     });
@@ -136,14 +140,13 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
         </header>
 
         <section className="filter-panel">
-          {/* 1. 球員與關鍵字搜尋 */}
           <div className="search-wrap">
             <input
               type="text"
               className="search-input"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="搜尋球員姓名（中/英文）、球隊或交易關鍵字..."
+              placeholder="搜尋球員英文姓名（如 Jarren Duran）、球隊或關鍵字..."
             />
             {searchQuery && (
               <button className="clear-btn" onClick={() => setSearchQuery("")}>
@@ -152,7 +155,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
             )}
           </div>
 
-          {/* 2. 日期範圍篩選 */}
           <div className="filter-section">
             <div className="filter-header-row">
               <span className="filter-label">篩選日期範圍：</span>
@@ -200,7 +202,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
             </div>
           </div>
 
-          {/* 3. 完整 30 支球隊篩選 */}
           <div className="filter-section">
             <div className="filter-header-row">
               <span className="filter-label">依球隊篩選（MLB 完整 30 隊）：</span>
@@ -250,7 +251,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
           </div>
         </section>
 
-        {/* 狀態與重設列 */}
         <div className="status-bar">
           <span>
             目前顯示 <strong>{filteredTrades.length}</strong> 筆異動紀錄
@@ -264,7 +264,6 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
           )}
         </div>
 
-        {/* 卡片列表或空狀態 */}
         {filteredTrades.length === 0 ? (
           <div className="empty-box">
             <h3>此條件下暫無交易或簽約紀錄</h3>
@@ -298,7 +297,7 @@ export default function TradeBoard({ report }: { report: TradeReport }) {
                     {trade.players_moved.map((player, pIdx) => (
                       <button
                         key={pIdx}
-                        onClick={() => setSearchQuery(player.split("(")[0].trim())}
+                        onClick={() => setSearchQuery(player)}
                         className="player-chip"
                       >
                         {player}
