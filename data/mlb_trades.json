@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "trades": [
+    {
+      "uid": "22c7d8024d28",
+      "date": "2026-12-13",
+      "category": "交易",
+      "contract_info": "3換1交易",
+      "teams": [],
+      "headline": "Algodoneros de Guasave與Mayos de Navojoa達成交易 Kevin Ribon等3人互換東家",
+      "summary": "Algodoneros de Guasave將RHP Kevin Ribon交易至Mayos de Navojoa，換取RHP Edwyn Valle以及LHP Denny Roman。",
+      "players_moved": [
+        "Kevin Ribon",
+        "Edwyn Valle",
+        "Denny Roman"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-13",
+      "raw_description": "Algodoneros de Guasave traded RHP Kevin Ribon to Mayos de Navojoa for RHP Edwyn  Valle and LHP Denny Roman."
+    },
     {
       "uid": "f6e76349c377",
       "date": "2026-12-09",
