@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "trades": [
     {
       "uid": "22c7d8024d28",
@@ -19,6 +19,42 @@
       "source_name": "MLB Stats API 官方交易公告",
       "source_url": "https://www.mlb.com/transactions/2026-12-13",
       "raw_description": "Algodoneros de Guasave traded RHP Kevin Ribon to Mayos de Navojoa for RHP Edwyn  Valle and LHP Denny Roman."
+    },
+    {
+      "uid": "c0a1e0a254b8",
+      "date": "2026-12-13",
+      "category": "交易",
+      "contract_info": "2換1交易",
+      "teams": [
+        "紐約洋基",
+        "舊金山巨人"
+      ],
+      "headline": "巨人與洋基達成交易，將 Evan Estevez 與 Jose Trevizo 送往紐約",
+      "summary": "舊金山巨人與紐約洋基達成一筆交易，巨人將外野手 Evan Estevez 以及右投手 Jose Trevizo 交易至洋基隊，換取現金補償。",
+      "players_moved": [
+        "Evan Estevez",
+        "Jose Trevizo",
+        "cash"
+      ],
+      "team_breakdown": [
+        {
+          "team": "紐約洋基",
+          "acquired": [
+            "Evan Estevez",
+            "Jose Trevizo"
+          ]
+        },
+        {
+          "team": "舊金山巨人",
+          "acquired": [
+            "cash"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-13",
+      "raw_description": "San Francisco Giants traded RF Evan Estevez and RHP Jose Trevizo to New York Yankees for cash."
     },
     {
       "uid": "f6e76349c377",
