@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "trades": [
+    {
+      "uid": "9d9e14fe2940",
+      "date": "2026-12-15",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [],
+      "headline": "阿拉瓜老虎與瑪格麗塔勇士達成交易 Yolmer Sánchez 與 Ramón Flores 互換東家",
+      "summary": "阿拉瓜老虎與瑪格麗塔勇士完成一筆球員交易，阿拉瓜老虎送出三壘手 Yolmer Sánchez，向瑪格麗塔勇士換取外野手 Ramón Flores。",
+      "players_moved": [
+        "Yolmer Sánchez",
+        "Ramón Flores"
+      ],
+      "team_breakdown": [],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-15",
+      "raw_description": "Tigres de Aragua traded 3B Yolmer Sánchez to Bravos de Margarita for RF Ramón Flores."
+    },
     {
       "uid": "22c7d8024d28",
       "date": "2026-12-13",
