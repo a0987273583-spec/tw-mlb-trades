@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "trades": [
     {
       "uid": "9d9e14fe2940",
@@ -73,6 +73,67 @@
       "source_name": "MLB Stats API 官方交易公告",
       "source_url": "https://www.mlb.com/transactions/2026-12-13",
       "raw_description": "San Francisco Giants traded RF Evan Estevez and RHP Jose Trevizo to New York Yankees for cash."
+    },
+    {
+      "uid": "ad2b752ea736",
+      "date": "2026-12-11",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "亞利桑那響尾蛇",
+        "波士頓紅襪"
+      ],
+      "headline": "響尾蛇與紅襪完成交易，將 Danny Serretti 送往波士頓",
+      "summary": "亞利桑那響尾蛇與波士頓紅襪達成交易協議，響尾蛇將三壘手 Danny Serretti 交易至紅襪隊。",
+      "players_moved": [
+        "Danny Serretti"
+      ],
+      "team_breakdown": [
+        {
+          "team": "波士頓紅襪",
+          "acquired": [
+            "Danny Serretti"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-11",
+      "raw_description": "Arizona Diamondbacks traded 3B Danny Serretti to Boston Red Sox."
+    },
+    {
+      "uid": "4920f8726c78",
+      "date": "2026-12-11",
+      "category": "交易",
+      "contract_info": "1換1交易",
+      "teams": [
+        "匹茲堡海盜",
+        "芝加哥小熊"
+      ],
+      "headline": "小熊與海盜達成球員交易，Zac Leigh 與 Javier Rivas 互換東家",
+      "summary": "芝加哥小熊與匹茲堡海盜進行交易，小熊將右投手 Zac Leigh 送往海盜，換取游擊手 Javier Rivas。",
+      "players_moved": [
+        "Zac Leigh",
+        "Javier Rivas"
+      ],
+      "team_breakdown": [
+        {
+          "team": "芝加哥小熊",
+          "acquired": [
+            "Javier Rivas"
+          ]
+        },
+        {
+          "team": "匹茲堡海盜",
+          "acquired": [
+            "Zac Leigh"
+          ]
+        }
+      ],
+      "official_status": "MLB 官方異動紀錄確認",
+      "source_name": "MLB Stats API 官方交易公告",
+      "source_url": "https://www.mlb.com/transactions/2026-12-11",
+      "raw_description": "Chicago Cubs traded RHP Zac Leigh to Pittsburgh Pirates for SS Javier Rivas."
     },
     {
       "uid": "f6e76349c377",
